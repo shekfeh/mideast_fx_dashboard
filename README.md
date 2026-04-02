@@ -101,7 +101,7 @@ COL = Food + Energy
 
 ---
 
-## 🚀 Use Cases
+## Use Cases
 
 - Crisis monitoring
 - FX distortion analysis
