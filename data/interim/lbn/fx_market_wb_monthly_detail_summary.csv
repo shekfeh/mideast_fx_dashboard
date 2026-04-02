@@ -1,0 +1,2 @@
+country,series_name,series_class,frequency,source,rows,min_date,max_date,min_value,max_value
+LBN,FX_MARKET_WB,fx_market,monthly,World Bank Market Dataset,171,2012-01-01,2026-03-01,1507.0,98264.52

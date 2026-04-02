@@ -1,0 +1,4 @@
+country,series_name,series_class,frequency,source,rows,min_date,max_date,min_value,max_value
+SYR,CPI_INDEX,general_cpi,annual,World Bank API,60,1960-01-01,2019-01-01,1.42492190269571,614.947220639849
+SYR,CPI_INFLATION_ANNUAL_PCT,inflation_rate,annual,World Bank API,60,1960-01-01,2019-01-01,-3.87897595034945,59.4843677088198
+SYR,FX_OFFICIAL_LCU_PER_USD,fx_official,annual,World Bank API,63,1960-01-01,2022-01-01,3.579999999,2505.74691085873

@@ -1,0 +1,3 @@
+item_name,n_months,min_date,max_date,median_value,selected_for_basket,dataset_type
+fuel_diesel,180,2011-01-01,2025-12-01,240.255,1,energy
+fuel_gas,180,2011-01-01,2025-12-01,3139.9375,1,energy

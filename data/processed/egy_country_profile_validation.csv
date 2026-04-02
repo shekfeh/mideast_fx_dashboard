@@ -1,0 +1,28 @@
+check,status,value,details
+row_count,info,316,Total number of rows in profile
+date_nulls,ok,0,Null dates in profile
+duplicate_dates,ok,0,Duplicate monthly rows by date
+date_sorted,ok,True,Dates are monotonic increasing
+missing_months_in_grid,ok,0,Missing months inside observed date range
+country_values,ok,EGY,Unique country values found in profile
+cpi_food_fao_negative_values,ok,0,Negative values in cpi_food_fao
+cpi_food_fao_zero_values,ok,0,Zero values in cpi_food_fao
+cpi_general_wb_negative_values,ok,0,Negative values in cpi_general_wb
+cpi_general_wb_zero_values,ok,0,Zero values in cpi_general_wb
+food_price_proxy_negative_values,ok,0,Negative values in food_price_proxy
+food_price_proxy_zero_values,ok,0,Zero values in food_price_proxy
+energy_price_proxy_negative_values,ok,0,Negative values in energy_price_proxy
+energy_price_proxy_zero_values,ok,0,Zero values in energy_price_proxy
+fx_parallel_negative_values,ok,0,Negative values in fx_parallel
+fx_parallel_zero_values,ok,0,Zero values in fx_parallel
+fx_official_negative_values,ok,0,Negative values in fx_official
+fx_official_zero_values,ok,0,Zero values in fx_official
+fx_official_daily_exists,warn,0,Column fx_official_daily not present
+fx_spread_recalculation,ok,0,Rows where fx_spread != fx_parallel - fx_official
+fx_ratio_recalculation,ok,0,Rows where fx_ratio != fx_parallel / fx_official
+food_inflation_proxy_recalculation,ok,0,Rows where food_inflation_proxy does not match pct_change(food_price_proxy)
+energy_inflation_proxy_recalculation,ok,0,Rows where energy_inflation_proxy does not match pct_change(energy_price_proxy)
+fx_parallel_huge_mom_jumps,ok,0,Count of |MoM pct_change| > 5.0 in fx_parallel
+fx_official_huge_mom_jumps,ok,0,Count of |MoM pct_change| > 5.0 in fx_official
+food_price_proxy_huge_mom_jumps,ok,0,Count of |MoM pct_change| > 3.0 in food_price_proxy
+energy_price_proxy_huge_mom_jumps,ok,0,Count of |MoM pct_change| > 3.0 in energy_price_proxy

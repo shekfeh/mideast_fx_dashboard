@@ -1,0 +1,8 @@
+metric,value
+rows,513
+unique_markets,1
+unique_regions,1
+unique_products,3
+unique_currencies,1
+min_date,2012-01-01 00:00:00
+max_date,2026-03-01 00:00:00

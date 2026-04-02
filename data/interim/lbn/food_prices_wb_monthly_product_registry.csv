@@ -1,0 +1,8 @@
+item_name,n_months,min_date,max_date,median_value,selected_for_basket,dataset_type
+eggs,171,2012-01-01,2026-03-01,6591.67,1,food
+oil,171,2012-01-01,2026-03-01,15136.94,1,food
+rice_fao,171,2012-01-01,2026-03-01,1882.86,1,food
+wheat_flour_fao,171,2012-01-01,2026-03-01,1378.0,1,food
+cabbage,171,2012-01-01,2026-03-01,772.0,0,food
+cucumbers,171,2012-01-01,2026-03-01,1586.49,0,food
+food_price_index,171,2012-01-01,2026-03-01,1.02,0,food

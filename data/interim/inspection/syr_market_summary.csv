@@ -1,0 +1,8 @@
+metric,value
+rows,35280
+unique_markets,98
+unique_regions,15
+unique_products,2
+unique_currencies,1
+min_date,2011-01-01 00:00:00
+max_date,2025-12-01 00:00:00

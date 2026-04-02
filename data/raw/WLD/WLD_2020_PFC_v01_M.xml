@@ -1,0 +1,2588 @@
+<?xml version="1.0" encoding="utf-8"?>
+<codeBook version="1.2.2" ID="WLD_2020_PFC_v01_M" xml-lang="en" xmlns="http://www.icpsr.umich.edu/DDI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.icpsr.umich.edu/DDI http://www.icpsr.umich.edu/DDI/Version1-2-2.xsd">
+	<docDscr>
+		<citation>
+			<titlStmt>
+				<titl>WLD_2020_PFC_v01_M</titl>
+				<IDNo>DDI_WLD_2020_PFC_v02_M</IDNo>
+			</titlStmt>
+			<prodStmt>
+				<producer abbr="DECDG" affiliation="The World Bank" role="Documentation of the DDI">Development Economics Data Group</producer>
+				<prodDate date="2020-10-29">2020-10-29</prodDate>
+				<software version="4.0.9" date="2013-04-23">Nesstar Publisher</software>
+			</prodStmt>
+			<verStmt>
+				<version>DDI Document  - Version 02 - (04/21/21)
+ This version is identical to DDI_WLD_2020_PFC_v01_M but country field has been updated to capture all the countries covered by survey.
+
+ Version 01 (October 2020)</version>
+			</verStmt>
+		</citation>
+	</docDscr>
+	<stdyDscr>
+		<citation>
+			<titlStmt>
+				<titl>Predicting Food Crises 2020</titl>
+				<subTitl>Dataset for reproducing working paper results</subTitl>
+				<IDNo>WLD_2020_PFC_v01_M</IDNo>
+			</titlStmt>
+			<rspStmt>
+				<AuthEnty affiliation="World Bank">Bo Pieter Johannes Andree</AuthEnty>
+				<AuthEnty affiliation="World Bank">Andres Chamorro</AuthEnty>
+				<AuthEnty affiliation="World Bank">Aart Kraay</AuthEnty>
+				<AuthEnty affiliation="World Bank">Phoebe Spencer</AuthEnty>
+				<AuthEnty affiliation="World Bank">Dieter Wang</AuthEnty>
+			</rspStmt>
+			<prodStmt>
+				<software version="4.0.9" date="2013-04-23">Nesstar Publisher</software>
+				<fundAg abbr="SPF">State and Peace-Building Trust Fund</fundAg>
+				<grantNo>TF0A7049 and TF0A5070</grantNo>
+			</prodStmt>
+			<distStmt>
+				<contact affiliation="World Bank" email="achamorroelizond@worldbank.org">Andres Elizondo</contact>
+				<contact affiliation="World Bank" email="bandree@worldbank.org">Bo Pieter Johannes Andree</contact>
+			</distStmt>
+			<verStmt>
+				<version date="2020-09"></version>
+			</verStmt>
+		</citation>
+		<stdyInfo>
+			<subject>
+				<keyword>Famine</keyword>
+				<keyword>Food Insecurity</keyword>
+				<keyword>Extreme Events</keyword>
+				<keyword>Unbalanced Data</keyword>
+				<keyword>Cost-sensitive learning</keyword>
+				<topcClas vocab="Journal of Economic Literature (JEL)" vocabURI="https://www.aeaweb.org/econlit/jelCodes.php">C01 - Econometrics</topcClas>
+				<topcClas vocab="Journal of Economic Literature (JEL)" vocabURI="https://www.aeaweb.org/econlit/jelCodes.php">C14 - Semiparametric and Nonparametric Methods: General</topcClas>
+				<topcClas vocab="Journal of Economic Literature (JEL)" vocabURI="https://www.aeaweb.org/econlit/jelCodes.php">C25 - Discrete Regression and Qualitative Choice Models - Discrete Regressors - Proportions - Probabilities</topcClas>
+				<topcClas vocab="Journal of Economic Literature (JEL)" vocabURI="https://www.aeaweb.org/econlit/jelCodes.php">C53 - Forecasting and Prediction Methods - Simulation Methods</topcClas>
+				<topcClas vocab="Journal of Economic Literature (JEL)" vocabURI="https://www.aeaweb.org/econlit/jelCodes.php">O10 - Economic Development - General</topcClas>
+			</subject>
+			<abstract>Globally, more than 130 million people are estimated to be in food crisis. These humanitarian disasters are associated with severe impacts on livelihoods that can reverse years of development gains. The existing outlooks of crisis-affected populations rely on expert assessment of evidence and are limited in their temporal frequency and ability to look beyond several months. This paper presents a statistical foresting approach to predict the outbreak of food crises with sufficient lead time for preventive action. Different use cases are explored related to possible alternative targeting policies and the levels at which finance is typically
+unlocked. The results indicate that, particularly at longer forecasting horizons, the statistical predictions compare favorably to expert-based outlooks. The paper concludes that statistical models demonstrate good ability to detect future outbreaks of food crises and that using statistical forecasting approaches may help increase lead time for action.</abstract>
+			<sumDscr>
+				<timePrd date="2007" event="start"></timePrd>
+				<timePrd date="2020" event="end"></timePrd>
+				<collDate date="2007" event="start"></collDate>
+				<collDate date="2020" event="end"></collDate>
+				<nation abbr="AFG">Afghanistan</nation>
+				<nation abbr="BFA">Burkina Faso</nation>
+				<nation abbr="ETH">Ethiopia</nation>
+				<nation abbr="GTM">Guatemala</nation>
+				<nation abbr="HTI">Haiti</nation>
+				<nation abbr="KEN">Kenya</nation>
+				<nation abbr="MLI">Mali</nation>
+				<nation abbr="MOZ">Mozambique</nation>
+				<nation abbr="MRT">Mauritania</nation>
+				<nation abbr="MWI">Malawi</nation>
+				<nation abbr="NER">Niger</nation>
+				<nation abbr="NGA">Nigeria</nation>
+				<nation abbr="SDN">Sudan</nation>
+				<nation abbr="SOM">Somalia</nation>
+				<nation abbr="SSD">South Sudan</nation>
+				<nation abbr="TCD">Chad</nation>
+				<nation abbr="UGA">Uganda</nation>
+				<nation abbr="YEM">Yemen, Rep.</nation>
+				<nation abbr="ZMB">Zambia</nation>
+				<nation abbr="ZWE">Zimbabwe</nation>
+				<geogCover>Afghanistan, Burkina Faso, Chad, Democratic Republic of Congo, Ethiopia, Guatemala, Haiti, Kenya, Malawi, Mali, Mauritania, Mozambique, Niger, Nigeria, Somalia, South Sudan, Sudan, Uganda, Yemen, Zambia, Zimbabwe</geogCover>
+			</sumDscr>
+		</stdyInfo>
+		<method>
+			<dataColl>
+				<sources></sources>
+				<collSitu>Data compiled from multiple sources, including surveys and satellite imagery</collSitu>
+			</dataColl>
+		</method>
+		<dataAccs>
+			<useStmt>
+				<citReq>Andree, Bo Pieter Johannes; Chamorro, Andres; Kraay, Aart; Spencer, Phoebe; Wang, Dieter. 2020. Predicting Food Crises. Policy Research Working Paper; No. 9412. World Bank, Washington, DC.</citReq>
+			</useStmt>
+		</dataAccs>
+	</stdyDscr>
+	<fileDscr ID="F1" URI="WLD_2020_PFC_v01_M.Nesstar?Index=0&amp;Name=predicting_food_crises_data">
+		<fileTxt>
+			<fileName>predicting_food_crises_data.NSDstat</fileName>
+			<fileCont>Data set used to produce results of the working paper: 
+Andree, Bo Pieter Johannes; Chamorro, Andres; Kraay, Aart; Spencer, Phoebe; Wang, Dieter. 2020. Predicting Food Crises. Policy Research Working Paper; No. 9412. World Bank, Washington, DC.</fileCont>
+			<dimensns>
+				<caseQnty>183596</caseQnty>
+				<varQnty>28</varQnty>
+			</dimensns>
+			<fileType>Nesstar 200801</fileType>
+		</fileTxt>
+	</fileDscr>
+	<dataDscr>
+		<var ID="V1" name="country" files="F1" intrvl="discrete">
+			<location StartPos="1" EndPos="28" width="28" RecSegNo="1"></location>
+			<labl>Name of country</labl>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<catgry>
+				<catValu>Afghanistan</catValu>
+				<catStat type="freq">5372</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Burki Faso</catValu>
+				<catStat type="freq">7110</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Chad</catValu>
+				<catStat type="freq">10744</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Democratic Republic of Congo</catValu>
+				<catStat type="freq">7900</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Ethiopia</catValu>
+				<catStat type="freq">11692</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Guatemala</catValu>
+				<catStat type="freq">3476</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Haiti</catValu>
+				<catStat type="freq">6636</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Kenya</catValu>
+				<catStat type="freq">11218</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Malawi</catValu>
+				<catStat type="freq">4266</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Mali</catValu>
+				<catStat type="freq">7900</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Mauritania</catValu>
+				<catStat type="freq">2054</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Mozambique</catValu>
+				<catStat type="freq">1738</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Niger</catValu>
+				<catStat type="freq">10586</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Nigeria</catValu>
+				<catStat type="freq">15642</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Somalia</catValu>
+				<catStat type="freq">11692</catStat>
+			</catgry>
+			<catgry>
+				<catValu>South Sudan</catValu>
+				<catStat type="freq">12324</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Sudan</catValu>
+				<catStat type="freq">12640</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Uganda</catValu>
+				<catStat type="freq">8848</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Yemen</catValu>
+				<catStat type="freq">10902</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Zambia</catValu>
+				<catStat type="freq">11376</catStat>
+			</catgry>
+			<catgry>
+				<catValu>Zimbabwe</catValu>
+				<catStat type="freq">9480</catStat>
+			</catgry>
+			<varFormat type="character" schema="other"></varFormat>
+		</var>
+		<var ID="V2" name="admin_code" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="29" EndPos="32" width="4" RecSegNo="1"></location>
+			<labl>Admin 2 code</labl>
+			<respUnit>Global Administrative Unit Layers (GAUL) - Food and Agriculture Organization (FAO)</respUnit>
+			<valrng>
+				<range min="0" max="1256"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<txt>Admin 2 code, can be used to match with a GAUL shapefile</txt>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Cross-section / Annual</notes>
+		</var>
+		<var ID="V3" name="admin_name" files="F1" intrvl="discrete">
+			<location StartPos="33" EndPos="57" width="25" RecSegNo="1"></location>
+			<labl>Name of district</labl>
+			<respUnit>Global Administrative Unit Layers (GAUL) - Food and Agriculture Organization (FAO)</respUnit>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<varFormat type="character" schema="other"></varFormat>
+			<notes>Frequency: Cross-section / Annual
+
+Includes:
+admin_name
+Abadam
+Abala
+Abalak
+Abdi
+Abeibara
+Abia
+Abiemnhom
+Aboudeia
+Abtouyour
+Abu Hamad
+Abu Jubaiyah
+Abyan
+Abyei
+Acul Du Nord
+Ad Dahi
+Ad Dali'
+Ad Damazin
+Ad Damer
+Ad Dinder
+Ad Douiem
+Ad Durayhimi
+Adan
+Adan Yabaal
+Addabah
+Addis Adaba
+Aderbissit
+Adjumani
+Adrar
+Afder
+Afgooye
+Afmadow
+Agnuak
+AguiÃ©
+Akobo
+Akwa Ibom
+Al Bayda'
+Al Deain
+Al Fasher
+Al Faw
+Al Fushqa
+Al Gadaref
+Al Galabat
+Al Gash
+Al Genei
+Al Gutai
+Al Hajjaylah
+Al Hali
+Al Hawak
+Al Jabalian
+Al Jarrahi
+Al Jawf
+Al Kamlin
+Al Khawkhah
+Al Kurumik
+Al Luhayyah
+Al Ma'afir
+Al Mahagil
+Al Mahrah
+Al Mahwit
+Al Mansuriyah
+Al Marawi'ah
+Al Matammah
+Al Mawasit
+Al Mi'
+Al Mighlaf
+Al Misrakh
+Al Mudaffar
+Al Mukha'
+Al Munirah
+Al Qahirah
+Al Qawis
+Al Rahd
+Al Roseires
+Al Wazi'iyah
+Alaba
+Alta Verapaz
+Amat Al 'Asimah
+Ambra
+Amdjarass
+Amran
+Anse-A-Veau
+Anse-D'Aiult
+Ansongo
+Apac
+Aquin
+Arcahaie
+Arlit
+Arsi
+Arua
+As Salam
+As Salif
+As Silw
+As Sukhh
+Ash Shamayatayn
+Askira/Uba
+Asosa
+Assaba
+Assongha
+At Ta'izziyah
+At Tuhayta
+Atbara
+Aweil Centre
+Aweil East
+Aweil North
+Aweil South
+Aweil West
+Awerial
+Awi/Agew
+Awusi
+Ayerou
+Ayod
+Az Zaydiyah
+Az Zuhrah
+Baardheere
+Badakhshan
+Bade
+Badghis
+Badhaadhe
+Badir
+Bafoulabe
+Bagaroua
+Baghlan
+Baguirmi
+Bainet
+Baja Verapaz
+Bajil
+Baki
+Balaka
+Balcad
+Bale
+Bale.1
+Baliet
+Balkh
+Balleyara
+Bam
+Bama
+Bamako
+Bamba
+Bamyan
+Bandarbeyla
+Bandiagara
+Bandundu
+Banibangou
+Bankass
+BankilarÃ©
+Banwa
+Bara
+Baraawe
+Baraderes
+Barh El Gazel Nord
+Barh El Gazel Ouest
+Barh El Gazel Sud
+Barh-Azoum
+Barh-KÃ´h
+Barh-Sara
+Barh-Sigka
+Baringo
+Baroueli
+Bas-Fleuve
+Bas-Uele
+Basketo
+Batha-Est
+Batha-Ouest
+Bauchi
+Baw
+Baydhaba
+Bayelsa
+Bayo
+Bayt Al Faqih
+Bazega
+Beitbridge
+Belbedji
+Belet Weyne
+Belet Xaawo
+Belle Anse
+Bench Maji
+Beni
+Benue
+Berber
+Berbera
+Bermo
+Bikita
+Bilma
+Biltine
+Bindura
+Binga
+Birni N'Konni
+Biu
+Bla
+Blantyre
+Boboye
+Boma
+Bomet
+Bondo
+Bor South
+Borama
+Bore
+Borgne
+Borkou
+Borkou Yala
+Bossaso
+Bosso
+Bougouni
+Bougouriba
+Boulgou
+Boulkiemde
+Bourem
+Bouza
+Brak
+Bu'aale
+Bubi
+Budi
+Bugiri
+Buhera
+Bukavu
+Bulawayo
+Bulilima (North)
+Bulo Burto
+Bundibugyo
+Bungoma
+Bura'
+Buram
+Burco
+Buret
+Bursari
+Burtinle
+Bushenyi
+Busia
+Busia.1
+Butembo
+Butere Mumias
+Buuhoodle
+Buur Hakaba
+Cabo Delgado
+Cabudwaaq
+Cadaado
+Cadale
+Cal/Pigi
+Caluula
+Cap Haitien
+Cataractes
+Caybo
+Cayes
+Ceca La Source
+Ceel Afweyn
+Ceel Barde
+Ceel Buur
+Ceel Dheer
+Ceel Waaq
+Ceerigaabo
+Centery
+Central Kisii
+Central Tigray
+Chadiza
+Chama
+Chardonnieres
+Chari
+Chavuma
+Chegutu
+Chibok
+Chibombo
+Chiengi
+Chikomba
+Chikwawa
+Chililabombwe
+Chilubi
+Chimaltengo
+Chimanimani
+Chingola
+Chinsali
+Chipata
+Chipinge
+Chiquimula
+Chiradzulu
+Chiredzi
+Chirumhanzu
+Chitipa
+Chivi
+Choma
+Chongwe
+Comoe
+Corail
+Coteaux
+Croix-Des-Bouquets
+Cross River
+Cueibet
+Dababa
+Daga
+Dakhlet Nouadhibou
+Dakoro
+Damagaram Takaya
+Damaturu
+Damboa
+Dar-Tama
+Dawro
+Daykundi
+Dedza
+Delta
+Demsa
+Dessalines
+Dhamar
+Dhubab
+Dhuusamarreeb
+Diema
+Diffa
+Diinsoor
+Dikwa
+Dilling
+Dimt Khadir
+Dioila
+Dioundiou
+Dire
+Dire Dawa
+Djenne
+Djourouf Al Ahmar
+Dodje
+Dogondoutchi
+Dongola
+Doolo
+Doolow
+Dosso
+Douentza
+Dowa
+Duk
+Dungass
+East Gojam
+East Harerge
+East Shewa
+East Wellega
+East al Gazera
+Eastern Tigray
+Ebonyi
+Edo
+Ekiti
+El Progreso
+Embu
+En Nuhud
+Enugu
+Equateur
+Escuintla
+Eyl
+Ezo
+Fada
+Fafan
+Falmey
+Fangak
+Fanti
+Farah
+Faryab
+Fashoda
+Federal Capital Territory
+Fika
+FilinguÃ©
+Fitri
+Fort Liberte
+Fufore
+Fune
+Gaalkacyo
+Gabi
+Galdogob
+Gamo Gofa
+Ganye
+Ganzourgou
+Gao
+Garbahaarey
+Garissa
+Garoowe
+Gaya
+Gaza
+Gazaoua
+Gbadolite
+Gebiley
+Gedio
+Geidam
+Geissan
+Gg
+Ghazni
+Ghebeish
+Ghor
+Girei
+Gogrial East
+Gogrial West
+Goives
+Gokwe North
+Gokwe South
+Goma
+Gombe
+Gombi
+Gorgol
+Goromonzi
+GothÃ¨ye
+Goudoumaria
+Goundam
+Gourma
+Gourma-Rharous
+GourÃ©
+Gove
+Grande Riviere Du Nord
+Grande Sido
+Gros Morne
+Guatemala
+Gubio
+Gucha
+Gueni
+Guera
+Guidan Roumdji
+Guidimaka
+Guit
+Gujba
+Guji
+Gulani
+Gulu
+Gurage
+Guruve
+Gutu
+Guyuk
+Guzamala
+Gwanda
+Gwembe
+Gweru
+Gwoza
+Hadiya
+Hadramaut
+Hajjah
+Halayeb
+Hamashkorieb
+Harare
+Haraze Mangueigne
+Haraze-Al-Biar
+Hareri
+Hargeysa
+Haut-Katanga
+Haut-Lomami
+Haut-Uele
+Hawul
+Hayfan
+Hays
+Hilmand
+Hinche
+Hirat
+Hobyo
+Hodh ech Chargui
+Hodh el Gharbi
+Hoima
+Homa Bay
+Hong
+Horo Guduru
+Houet
+Huehuetengo
+Hurungwe
+Hwange
+Ibb
+Ibba
+Id El Ghanem
+Iferouane
+Iganga
+Ijara
+Ikotos
+IllÃ©la
+Ilubabor
+Imo
+Inchiri
+Ingall
+Inhambane
+Insiza
+Ioba
+Iriba
+Isiolo
+Iskushuban
+Isoka
+Itezhi-Tezhi
+Ituri
+Izabal
+Jabal Habashi
+Jabal Ra's
+Jacmel
+Jada
+Jakusko
+Jalalaqsi
+Jalapa
+Jamaame
+Jarar
+Jariiban
+Jawzjan
+Jebrat al Sheikh
+Jere
+Jeremie
+Jigawa
+Jilib
+Jimma
+Jinja
+Jowhar
+Juba
+Jur River
+Jutiapa
+KT
+Kabale
+Kabarole
+Kaberamaido
+Kabia
+Kabinda
+Kabkabiya
+Kabompo
+Kabul
+Kabwe
+Kadiogo
+Kadiolo
+Kadoma
+Kadu
+Kadugli
+Kafue
+Kaga
+Kajiado
+Kajo-keji
+Kakamega
+Kala/Balge
+Kalabo
+Kalangala
+Kalomo
+Kalulushi
+Kamaran
+Kampala
+Kamuli
+Kamwenge
+Kandahar
+Kanem
+Kanga
+Kangaba
+Kano
+KantchÃ©
+Kanungu
+Kaoma
+Kapchorwa
+Kapiri Mposhi
+Kapisa
+Kapoeta East
+Kapoeta North
+Kapoeta South
+Kaputa
+Karary
+Karasuwa
+Kariba
+Karonga
+Kas
+Kasai
+Kasai.1
+Kasama
+Kasempa
+Kasese
+Kassala
+Kasungu
+Katakwi
+Katete
+Kati
+Katsi
+Kawambwa
+Kayes
+Kayunga
+Kazungula
+Kebbi
+Keffa
+Keita
+Keiyo
+Kelem Wellega
+Kemashi
+Kenedougou
+Kenieba
+Kericho
+Khari
+Khartoum
+Khartoum Bahri
+Khost
+Kiambu
+Kibale
+Kiboga
+Kidal
+Kikwit
+Kilbati
+Kilifi
+Kimiti
+Kindu
+Kinshasa
+Kirinyaga
+Kisangani
+Kismaayo
+Kisoro
+Kisumu
+Kita
+Kitgum
+Kitui
+Kitwe
+Koch
+Kogi
+Koibatek
+Kollo
+Kolokani
+Kolondieba
+Kolwezi
+Kolwezi.1
+Komonjdjari
+Kompienga
+Konduga
+Konta
+Korahe
+Koro
+Kossi
+Kosti
+Kotido
+Kouh-Est
+Kouh-Ouest
+Koulikoro
+Koulpelogo
+Kouritenga
+Kourweogo
+Koutiala
+Kukawa
+Kumi
+Kunduz
+Kur
+Kuria
+Kurtunwaarey
+Kutum
+Kwale
+Kwango
+Kwara
+Kwaya Kusar
+Kwekwe
+Kwilu
+Kyenjojo
+La Nya
+La Nya PendÃ©
+La PendÃ©
+Laas Caanood
+Laasqoray
+Lac Iro
+Lac Wey
+Lac-LÃ©rÃ©
+Lafon
+Lagawa
+Laghman
+Lagos
+Lahij
+Laikipia
+Lainya
+Lamu
+Lamurde
+Lascahobas
+Leer
+Leogane
+Leraba
+Liben
+Likasi
+Lilongwe
+Limbe
+Lira
+Livingstone
+Loga
+Logar
+Longochuk
+Loroum
+Loug-Chari
+Luakpiny/sir
+Lualaba
+Luangwa
+Luanshya
+Lubumbashi
+Lufwanyama
+Lugari
+Lughaye
+Lukaya
+Lukulu
+Lulua
+Lundazi
+Lupane
+Lusaka
+Luuq
+Luwero
+Luwingu
+MPongwe
+Ma'rib
+Maban
+Machakos
+Machi
+Machinga
+Maci
+Madagali
+Madaoua
+Madarounfa
+Mafa
+Magaria
+Magumeri
+Magwi
+Maiduguri
+Maiha
+Maiwut
+Majang
+Makonde
+Makoni
+Makueni
+Malakal
+Malbaza
+Malindi
+Mambwe
+Mamdi
+Mandera
+Mandoul Occidental
+Mandoul Oriental
+MangalmÃ©
+Mangochi
+Mangwe (South)
+Manica
+Maniema
+Mansa
+Manyo
+Maputo
+Maputo City
+Maqbah
+Maragua
+Marakwet
+Maridi
+Marka
+Marmelade
+Marondera
+Marsabit
+Marte
+Masaiti
+Masaka
+Mashra'ah wa Hadn
+Masindi
+Masvingo
+Matadi
+Matobo
+Mawiyah
+Mawza'
+Mayahi
+Mayendit
+Mayo Binder
+Mayo Boneye
+Mayo-Belwa
+Mayo-Dallah
+Mayo-Lemi
+Mayom
+Mayuge
+Mazabuka
+Mazowe
+MaÃ¯-Ndombe
+MaÃ¯nÃ© Soroa
+Mbala
+Mbale
+Mbandaka
+Mbarara
+Mbeere
+Mberengwa
+Mbuji-Mayi
+Mchinji
+Megri
+Meka
+Mellit
+Melut
+Merawi
+Meru Central
+Meru North
+Meru South
+Metekel
+Michika
+Migori
+Milenge
+Miragoane
+Mirebalais
+Mirriah
+Mkushi
+Mobbar
+Mole Saint Nicolas
+Mombasa
+Mongala
+Mongu
+Monguno
+Mont Illi
+Monts de Lam
+Monze
+Mopti
+Morobo
+Moroto
+Mouhoun
+Mount Darwin
+Mourtcha
+Moyale
+Moyo
+Mpigi
+Mpika
+Mporokoso
+Mpulungu
+Mt Elgon
+Mubende
+Mubi North
+Mubi South
+Mudzi
+Mufulira
+Mufumbwe
+Mukjar
+Mukono
+Mulanje
+Mumbwa
+Mundri East
+Mundri West
+Mungwi
+Muranga
+Murehwa
+Mutare
+Mutasa
+Mutoko
+Mvolo
+Mwanza
+Mwene-Ditu
+Mwenezi
+Mwense
+Mwingi
+Mwinilunga
+Mzimba
+N'Gourti
+N'Guigmi
+Nchelenge
+Ndjame
+Ndola
+Nebbi
+Neno
+Ngala
+Nganzai
+Ngourkoussou
+Nguru
+Niafunke
+Niassa
+Niger
+Nimroz
+Niono
+Nioro
+Nkayi
+Nkhata Bay
+Nkhotakota
+Nogob
+Nord-Kanem
+Nord-Kivu
+Nord-Ubangi
+North Gonder
+North Shewa(R3)
+North Shewa(R4)
+North Western Tigray
+North Wollo
+North al Gazera
+Nouakchott
+Noumbiel
+Nsanje
+Ntcheu
+Ntchisi
+Ntungamo
+Nuer
+Numan
+Nuristan
+Nyala
+Nyala.1
+Nyamira
+Nyandarua
+Nyando
+Nyanga
+Nyeri
+Nyimba
+Nyirol
+Nzara
+Ogun
+Omdurman
+Ondo
+Oromia
+Osun
+Ouallam
+Ouaminthe
+Ouara
+Oubritenga
+Oudalan
+Owdweyne
+Oyo
+Pader
+Paktika
+Paktya
+Pallisa
+Panjsher
+Panyijiar
+Panyikang
+Pariang
+Parwan
+Passore
+Petauke
+Peten
+Phalombe
+Pibor
+Plaisance
+Plateau
+Plateaux
+Pochalla
+Poni
+Port De Paix
+Port Sudan
+Port-Au-Prince
+Port-Salut
+Potiskum
+Qandala
+Qansax Dheere
+Qardho
+Qoryooley
+Quetzaltengo
+Quiche
+Rab Dhuure
+Rachuonyo
+Raga
+Rakai
+Rashad
+Raymah
+Renk
+Retalhuleu
+Rivers
+Rubko
+Rukungiri
+Rumbek Centre
+Rumbek East
+Rumbek North
+Rumphi
+Rushinga
+Sa'a
+Sa'dah
+Saakow
+Sabir Al Mawadim
+Sablaale
+Sacatepequez
+Saint Louis Du Nord
+Saint-Marc
+Saint-Raphael
+Salah
+Salima
+Samangan
+Samburu
+Samfya
+Sami'
+San
+San Marcos
+Sanguie
+Sankuru
+Sanmatenga
+Santa Rosa
+Sar-e-Pul
+Say
+Segen Peoples'
+Segou
+Seke
+Selti
+Sembabule
+Senga
+Seno
+Senr
+Serenje
+Sesheke
+Seteet
+Shabelle
+Shabwah
+Shamva
+Shangombo
+Shani
+Shar'ab Ar Rawh
+Shar'ab As Salam
+Sharg En Nile
+Sharq al Gazera
+Sheikan
+Sheikh
+Sheka
+Shelleng
+Shendi
+Shurugwi
+Siavonga
+Siaya
+Sidama
+Sikasso
+Singa
+Sinkat
+Sironko
+Sissili
+Siti
+Sizongwe
+Socotra
+Sofala
+Sokoto
+Solola
+Solwezi
+Song
+Soroti
+Soum
+Sourou
+South Gonder
+South Khartoum
+South Omo
+South West Shewa
+South Wollo
+South al Gazera
+Southern Tigray
+Sowdari
+Special Woreda
+Suba
+Suchitepequez
+Sud-Kivu
+Sud-Ubangi
+Ta River
+Tagant
+Tahoua
+Taita Taveta
+Takeita
+Takhar
+Taleex
+Talodi
+Tambura
+Tandjile-Centre
+Tandjile-Est
+Tandjile-Ouest
+Tanganyka
+Tanout
+Tapoa
+Taraba
+Tarmuwa
+Tassara
+Tayeeglow
+Tchintabaraden
+Tchirozerine
+Tenenkou
+Terekeka
+Tesker
+Teso
+Tessalit
+Tessaoua
+Tete
+Tharaka
+Thika
+Thyolo
+Tibesti-Est
+Tibesti-Ouest
+Tibiri
+TillabÃ©ri
+Tillia
+Tin-Essako
+Tiris Zemmour
+Tokar
+Tombouctou
+Tominian
+Tonj East
+Tonj North
+Tonj South
+Torit
+Torodi
+Tororo
+Totonicapan
+Toungo
+Trans Mara
+Trans Nzoia
+Trarza
+Trou Du Nord
+Tshilenge
+Tsholotsho
+Tshopo
+Tshuapa
+Tulus
+Turka
+Tuy
+Twic
+Twic East
+TÃ©ra
+UMP
+Uasin Gishu
+Ulang
+Um Al Gura
+Um Badda
+Um Kadada
+Um Rawaba
+Umguza
+Umzingwane
+Uror
+Uruzgan
+Valliere
+Vihiga
+Ville de Maradi
+Ville de Niamey
+Ville de Tahoua
+Ville de Zinder
+Waajid
+Wadi Halfa
+Wadi-Bissam
+Wag Himra
+Wajir
+Wakiso
+Wanla Weyn
+Wardak
+Wardi Hawar
+Wau
+Wayi
+Wedza
+West Arsi
+West Gojam
+West Harerge
+West Pokot
+West Shewa
+West Wellega
+Western Tigray
+Wolayita
+Wulu
+Xarardheere
+Xudun
+Xudur
+Yagha
+Yambio
+Yanfolila
+Yatenga
+Yei
+Yelimane
+Yem
+Yirol East
+Yirol West
+Yola North
+Yola South
+Yorosso
+Youwarou
+Yumbe
+Yunusari
+Yusufari
+Zabid
+Zabul
+Zacapa
+Zaka
+Zallingi
+Zambezi
+Zambezia
+Zamfara
+Zeylac
+Ziro
+Zomba
+Zondoma
+Zongo
+Zoundweogo
+Zvimba
+Zvishavane
+gero
+houri
+hr Atbara
+irobi
+kapiripirit
+kasongola
+konde
+kuru
+mentenga
+mpula
+mwala
+ndi North
+ndi South
+ngarhar
+ngere
+ra
+rok
+sarawa
+yala</notes>
+		</var>
+		<var ID="V4" name="centx" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="58" EndPos="73" width="16" RecSegNo="1"></location>
+			<labl>centroid - longitude (x)</labl>
+			<respUnit>Global Administrative Unit Layers (GAUL) - Food and Agriculture Organization (FAO)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="-91.931396484375" max="71.4559478759766"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Cross-section / Annual</notes>
+		</var>
+		<var ID="V5" name="centy" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="74" EndPos="90" width="17" RecSegNo="1"></location>
+			<labl>centroid - latitude (y)</labl>
+			<respUnit>Global Administrative Unit Layers (GAUL) - Food and Agriculture Organization (FAO)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="-25.9617004394531" max="37.0377502441406"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Cross-section / Annual</notes>
+		</var>
+		<var ID="V6" name="year_month" files="F1" intrvl="discrete">
+			<location StartPos="91" EndPos="97" width="7" RecSegNo="1"></location>
+			<labl>Year and month</labl>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<catgry>
+				<catValu>2007_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2007_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_03</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_04</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_05</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_06</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_07</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_08</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_09</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_10</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_11</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019_12</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2020_01</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2020_02</catValu>
+				<catStat type="freq">1162</catStat>
+			</catgry>
+			<varFormat type="character" schema="other"></varFormat>
+		</var>
+		<var ID="V7" name="year" files="F1" dcml="0" intrvl="discrete">
+			<location StartPos="98" EndPos="101" width="4" RecSegNo="1"></location>
+			<labl>Year</labl>
+			<valrng>
+				<range min="2007" max="2020"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<catgry>
+				<catValu>2007</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2008</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2009</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2010</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2011</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2012</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2013</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2014</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2015</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2016</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2017</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2018</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2019</catValu>
+				<catStat type="freq">13944</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2020</catValu>
+				<catStat type="freq">2324</catStat>
+			</catgry>
+			<varFormat type="numeric" schema="other"></varFormat>
+		</var>
+		<var ID="V8" name="month" files="F1" dcml="0" intrvl="discrete">
+			<location StartPos="102" EndPos="103" width="2" RecSegNo="1"></location>
+			<labl>Month</labl>
+			<valrng>
+				<range min="1" max="12"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<catgry>
+				<catValu>1</catValu>
+				<catStat type="freq">16268</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2</catValu>
+				<catStat type="freq">16268</catStat>
+			</catgry>
+			<catgry>
+				<catValu>3</catValu>
+				<catStat type="freq">15106</catStat>
+			</catgry>
+			<catgry>
+				<catValu>4</catValu>
+				<catStat type="freq">15106</catStat>
+			</catgry>
+			<catgry>
+				<catValu>5</catValu>
+				<catStat type="freq">15106</catStat>
+			</catgry>
+			<catgry>
+				<catValu>6</catValu>
+				<catStat type="freq">15106</catStat>
+			</catgry>
+			<catgry>
+				<catValu>7</catValu>
+				<catStat type="freq">15106</catStat>
+			</catgry>
+			<catgry>
+				<catValu>8</catValu>
+				<catStat type="freq">15106</catStat>
+			</catgry>
+			<catgry>
+				<catValu>9</catValu>
+				<catStat type="freq">15106</catStat>
+			</catgry>
+			<catgry>
+				<catValu>10</catValu>
+				<catStat type="freq">15106</catStat>
+			</catgry>
+			<catgry>
+				<catValu>11</catValu>
+				<catStat type="freq">15106</catStat>
+			</catgry>
+			<catgry>
+				<catValu>12</catValu>
+				<catStat type="freq">15106</catStat>
+			</catgry>
+			<varFormat type="numeric" schema="other"></varFormat>
+		</var>
+		<var ID="V9" name="fews_ipc" files="F1" dcml="0" intrvl="discrete">
+			<location StartPos="104" EndPos="104" width="1" RecSegNo="1"></location>
+			<labl>IPC Phase as classified by FEWS NET</labl>
+			<respUnit>FEWS NET</respUnit>
+			<valrng>
+				<range min="1" max="5"></range>
+			</valrng>
+			<sumStat type="vald">40952</sumStat>
+			<sumStat type="invd">142644</sumStat>
+			<txt>IPC Phase as classified by FEWS NET. Source at the livelihood zone level has been spatially joined to districts using largest spatial overlap rule.</txt>
+			<catgry>
+				<catValu>1</catValu>
+				<labl>Minimal</labl>
+				<catStat type="freq">24162</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2</catValu>
+				<labl>Stressed</labl>
+				<catStat type="freq">10736</catStat>
+			</catgry>
+			<catgry>
+				<catValu>3</catValu>
+				<labl>Crisis</labl>
+				<catStat type="freq">5131</catStat>
+			</catgry>
+			<catgry>
+				<catValu>4</catValu>
+				<labl>Emergency</labl>
+				<catStat type="freq">895</catStat>
+			</catgry>
+			<catgry>
+				<catValu>5</catValu>
+				<labl>Famine</labl>
+				<catStat type="freq">28</catStat>
+			</catgry>
+			<catgry missing="Y">
+				<catValu>Sysmiss</catValu>
+				<catStat type="freq">142644</catStat>
+			</catgry>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: 3-4 monthly</notes>
+		</var>
+		<var ID="V10" name="fews_ha" files="F1" dcml="0" intrvl="discrete">
+			<location StartPos="105" EndPos="105" width="1" RecSegNo="1"></location>
+			<labl>Humanitarian Assistance Tag</labl>
+			<respUnit>FEWS NET</respUnit>
+			<valrng>
+				<range min="0" max="1"></range>
+			</valrng>
+			<sumStat type="vald">29722</sumStat>
+			<sumStat type="invd">153874</sumStat>
+			<txt>Tag denoting presence of humanitarian assistance as marked by(!) on FEWS NET maps.</txt>
+			<catgry>
+				<catValu>0</catValu>
+				<labl>0</labl>
+				<catStat type="freq">27548</catStat>
+			</catgry>
+			<catgry>
+				<catValu>1</catValu>
+				<labl>1</labl>
+				<catStat type="freq">2174</catStat>
+			</catgry>
+			<catgry missing="Y">
+				<catValu>Sysmiss</catValu>
+				<catStat type="freq">153874</catStat>
+			</catgry>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: 3-4 monthly</notes>
+		</var>
+		<var ID="V11" name="fews_proj_near" files="F1" dcml="0" intrvl="discrete">
+			<location StartPos="106" EndPos="106" width="1" RecSegNo="1"></location>
+			<labl>FEWS Near-term projection (3 or 4 months ahead)</labl>
+			<respUnit>FEWS NET</respUnit>
+			<valrng>
+				<range min="1" max="5"></range>
+			</valrng>
+			<sumStat type="vald">33669</sumStat>
+			<sumStat type="invd">149927</sumStat>
+			<txt>IPC Phase (1 to 5) as classified by FEWS NET in near-term outlooks. Source at the livelihood zone level has been spatially joined to districts using largest spatial overlap rule.</txt>
+			<catgry>
+				<catValu>1</catValu>
+				<labl>Minimal</labl>
+				<catStat type="freq">19872</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2</catValu>
+				<labl>Stressed</labl>
+				<catStat type="freq">8276</catStat>
+			</catgry>
+			<catgry>
+				<catValu>3</catValu>
+				<labl>Crisis</labl>
+				<catStat type="freq">4536</catStat>
+			</catgry>
+			<catgry>
+				<catValu>4</catValu>
+				<labl>Emergency</labl>
+				<catStat type="freq">931</catStat>
+			</catgry>
+			<catgry>
+				<catValu>5</catValu>
+				<labl>Famine</labl>
+				<catStat type="freq">54</catStat>
+			</catgry>
+			<catgry missing="Y">
+				<catValu>Sysmiss</catValu>
+				<catStat type="freq">149927</catStat>
+			</catgry>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: 3-4 monthly</notes>
+		</var>
+		<var ID="V12" name="fews_proj_near_ha" files="F1" dcml="0" intrvl="discrete">
+			<location StartPos="107" EndPos="107" width="1" RecSegNo="1"></location>
+			<labl>FEWS Near-term projection Humanitarian Assistance Tag</labl>
+			<respUnit>FEWS NET</respUnit>
+			<valrng>
+				<range min="0" max="1"></range>
+			</valrng>
+			<sumStat type="vald">31583</sumStat>
+			<sumStat type="invd">152013</sumStat>
+			<txt>Tag denoting presence of humanitarian assistance as marked by(!) on FEWS NET near-term projection maps.</txt>
+			<catgry>
+				<catValu>0</catValu>
+				<labl>0</labl>
+				<catStat type="freq">29626</catStat>
+			</catgry>
+			<catgry>
+				<catValu>1</catValu>
+				<labl>1</labl>
+				<catStat type="freq">1957</catStat>
+			</catgry>
+			<catgry missing="Y">
+				<catValu>Sysmiss</catValu>
+				<catStat type="freq">152013</catStat>
+			</catgry>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: 3-4 monthly</notes>
+		</var>
+		<var ID="V13" name="fews_proj_med" files="F1" dcml="0" intrvl="discrete">
+			<location StartPos="108" EndPos="108" width="1" RecSegNo="1"></location>
+			<labl>FEWS Medium-term projection (6 or 8 months ahead)</labl>
+			<respUnit>FEWS NET</respUnit>
+			<valrng>
+				<range min="1" max="5"></range>
+			</valrng>
+			<sumStat type="vald">33426</sumStat>
+			<sumStat type="invd">150170</sumStat>
+			<txt>IPC Phase (1 to 5)  as classified by FEWS NET in medium-term outlooks. Source at the livelihood zone level has been spatially joined to districts using largest spatial overlap rule.</txt>
+			<catgry>
+				<catValu>1</catValu>
+				<labl>Minimal</labl>
+				<catStat type="freq">20204</catStat>
+			</catgry>
+			<catgry>
+				<catValu>2</catValu>
+				<labl>Stressed</labl>
+				<catStat type="freq">7792</catStat>
+			</catgry>
+			<catgry>
+				<catValu>3</catValu>
+				<labl>Crisis</labl>
+				<catStat type="freq">4226</catStat>
+			</catgry>
+			<catgry>
+				<catValu>4</catValu>
+				<labl>Emergency</labl>
+				<catStat type="freq">1163</catStat>
+			</catgry>
+			<catgry>
+				<catValu>5</catValu>
+				<labl>Famine</labl>
+				<catStat type="freq">41</catStat>
+			</catgry>
+			<catgry missing="Y">
+				<catValu>Sysmiss</catValu>
+				<catStat type="freq">150170</catStat>
+			</catgry>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: 3-4 monthly</notes>
+		</var>
+		<var ID="V14" name="fews_proj_med_ha" files="F1" dcml="0" intrvl="discrete">
+			<location StartPos="109" EndPos="109" width="1" RecSegNo="1"></location>
+			<labl>FEWS Medium-term projection Humanitarian Assistance Tag</labl>
+			<respUnit>FEWS NET</respUnit>
+			<valrng>
+				<range min="0" max="1"></range>
+			</valrng>
+			<sumStat type="vald">31340</sumStat>
+			<sumStat type="invd">152256</sumStat>
+			<txt>Tag denoting presence of humanitarian assistance as marked by(!) on FEWS NET medium-term projection maps.</txt>
+			<catgry>
+				<catValu>0</catValu>
+				<labl>0</labl>
+				<catStat type="freq">30010</catStat>
+			</catgry>
+			<catgry>
+				<catValu>1</catValu>
+				<labl>1</labl>
+				<catStat type="freq">1330</catStat>
+			</catgry>
+			<catgry missing="Y">
+				<catValu>Sysmiss</catValu>
+				<catStat type="freq">152256</catStat>
+			</catgry>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: 3-4 monthly</notes>
+		</var>
+		<var ID="V15" name="ndvi_mean" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="110" EndPos="128" width="19" RecSegNo="1"></location>
+			<labl>Normalized Difference Vegetation Index (NDVI)</labl>
+			<respUnit>MODIS (Terra 16-day 250m), processed in Google Earth Engine). Cropland mask (GFSAD), pasture mask (FAO - FGGD)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="-0.0426201187074184" max="0.862342000007629"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<sumStat type="min">-0.0426</sumStat>
+			<sumStat type="max">0.862</sumStat>
+			<txt>Normalized Difference Vegetation Index (NDVI) is a measure of the “greenness,” the relative density and health of vegetation, of the earth’s surface. The values range from -1 and +1. Values greater than .1 generally denote increasing degrees in the greenness and intensity of vegetation. Values between 0 and .1 are commonly characteristic of rocks and bare soil, and values less than 0 sometimes indicate clouds, rain, and snow.</txt>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Raw images (16-day) are aggregated to the monthly level using the average, min and max pixel value. Monthly images are summarized to the district level using the average value.</notes>
+		</var>
+		<var ID="V16" name="ndvi_anom" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="129" EndPos="144" width="16" RecSegNo="1"></location>
+			<labl>NDVI anomalies</labl>
+			<respUnit>MODIS (Terra 16-day 250m), processed in Google Earth Engine). Cropland mask (GFSAD), pasture mask (FAO - FGGD)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="-5496.615234375" max="3790.71337890625"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<sumStat type="min">-5496.615</sumStat>
+			<sumStat type="max">3790.713</sumStat>
+			<txt>Anomalies are calculated by dividing the current monthly value by the long-term average for that month, multiplied by 100. Values below 100% represent vegetation cover deficits, above 100% vegetation cover above average. Broadly values between 90% and 110% are considered as being within the range of normal variability.</txt>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Raw images (16-day) are aggregated to the monthly level using the average, min and max pixel value. Monthly images are summarized to the district level using the average value.</notes>
+		</var>
+		<var ID="V17" name="rain_mean" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="145" EndPos="160" width="16" RecSegNo="1"></location>
+			<labl>Rainfall Estimates from Rain Gauge and Satellite Observations (CHIRPS) - Mean</labl>
+			<respUnit>CHIRPS Pentad, processed in Google Earth Engine). Cropland mask (GFSAD), pasture mask (FAO - FGGD)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="0" max="125.927200317383"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<sumStat type="min">0</sumStat>
+			<sumStat type="max">125.927</sumStat>
+			<txt>CHIRPS incorporates 0.05° resolution satellite imagery with in-situ station data to create gridded rainfall time series for trend analysis and seasonal drought monitoring. CHIRPS data is available at 5 and 10 day accumulations.</txt>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Raw images (5-day) are aggregated to the monthly level using the average value. Monthly images are summarized to the district level using the average value.</notes>
+		</var>
+		<var ID="V18" name="rain_anom" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="161" EndPos="177" width="17" RecSegNo="1"></location>
+			<labl>Rainfall Estimates from Rain Gauge and Satellite Observations (CHIRPS) - Anomalies</labl>
+			<respUnit>CHIRPS Pentad, processed in Google Earth Engine). Cropland mask (GFSAD), pasture mask (FAO - FGGD)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="-42.5106506347656" max="80.8044204711914"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<sumStat type="min">-42.511</sumStat>
+			<sumStat type="max">80.804</sumStat>
+			<txt>Anomalies are calculated by substracting the current monthly value from the long-term average for that month.</txt>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Raw images (5-day) are aggregated to the monthly level using the average value. Monthly images are summarized to the district level using the average value.</notes>
+		</var>
+		<var ID="V19" name="et_mean" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="178" EndPos="193" width="16" RecSegNo="1"></location>
+			<labl>Evapotranspiration mean</labl>
+			<respUnit>Modis (Terra 8-day 500m)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="0" max="47.9041900634766"></range>
+			</valrng>
+			<sumStat type="vald">183483</sumStat>
+			<sumStat type="invd">113</sumStat>
+			<sumStat type="min">0</sumStat>
+			<sumStat type="max">47.904</sumStat>
+			<txt>Evapotranspiration is a measurement of the amount of water required for plant growth. The algorithm used for the MOD16 data product collection is based on the logic
+of the Penman-Monteith equation, which includes inputs of daily
+meteorological reanalysis data along with MODIS remotely sensed data
+products such as vegetation property dynamics, albedo, and land cover.</txt>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Raw images (5-day) are aggregated to the monthly level using the average value. Monthly images are summarized to the district level using the average value.</notes>
+		</var>
+		<var ID="V20" name="et_anom" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="194" EndPos="210" width="17" RecSegNo="1"></location>
+			<labl>Evapotranspiration anomalies</labl>
+			<respUnit>Modis (Terra 8-day 500m)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="-17.4978504180908" max="17.113410949707"></range>
+			</valrng>
+			<sumStat type="vald">183483</sumStat>
+			<sumStat type="invd">113</sumStat>
+			<sumStat type="min">-17.498</sumStat>
+			<sumStat type="max">17.113</sumStat>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Raw images (5-day) are aggregated to the monthly level using the average value. Monthly images are summarized to the district level using the average value.</notes>
+		</var>
+		<var ID="V21" name="acled_count" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="211" EndPos="213" width="3" RecSegNo="1"></location>
+			<labl>Count of violent events (ACLED)</labl>
+			<respUnit>Armed Conflict Location &amp; Event Data Project (ACLED)</respUnit>
+			<valrng>
+				<range min="0" max="265"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<sumStat type="min">0</sumStat>
+			<sumStat type="max">265</sumStat>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Event data is daily, aggregated to monthly using sum</notes>
+		</var>
+		<var ID="V22" name="acled_fatalities" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="214" EndPos="217" width="4" RecSegNo="1"></location>
+			<labl>Sum of number of fatalities (ACLED data)</labl>
+			<respUnit>Armed Conflict Location &amp; Event Data Project (ACLED)</respUnit>
+			<valrng>
+				<range min="0" max="2394"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<sumStat type="min">0</sumStat>
+			<sumStat type="max">2394</sumStat>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Event data is daily, aggregated to monthly using sum</notes>
+		</var>
+		<var ID="V23" name="p_staple_food" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="218" EndPos="233" width="16" RecSegNo="1"></location>
+			<labl>Food Price Index with January 2010 as base month</labl>
+			<respUnit>Food Security and Nutrition Analysis Unit (FSNAU), World Food Programme (WFP)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="0.1973866969347" max="139.999099731445"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Market prices are monthly</notes>
+		</var>
+		<var ID="V25" name="area" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="234" EndPos="249" width="16" RecSegNo="1"></location>
+			<labl>Area of district in (sq. mts.)</labl>
+			<respUnit>Hidden Dimension of Poverty Dataset (World Bank)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="10.2975301742554" max="331292"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<sumStat type="min">10.298</sumStat>
+			<sumStat type="max">331292</sumStat>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Cross-section / Annual</notes>
+		</var>
+		<var ID="V26" name="cropland_pct" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="250" EndPos="265" width="16" RecSegNo="1"></location>
+			<labl>Percentage occurrence of cropland (FAO)</labl>
+			<respUnit>Hidden Dimension of Poverty Dataset (World Bank)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="0" max="99.2402496337891"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<sumStat type="min">0</sumStat>
+			<sumStat type="max">99.24</sumStat>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Cross-section / Annual</notes>
+		</var>
+		<var ID="V28" name="pop" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="266" EndPos="281" width="16" RecSegNo="1"></location>
+			<labl>UN-adjusted population count per year</labl>
+			<valrng>
+				<range UNITS="REAL" min="2123.30004882812" max="14050941"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<txt>UN-adjusted population count per year, interpolation of CIESIN-GPW (GPWv4-adjusted) data - sum of grids</txt>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Cross-section / Annual</notes>
+		</var>
+		<var ID="V24" name="ruggedness_mean" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="282" EndPos="297" width="16" RecSegNo="1"></location>
+			<labl>Hundreds of metres of elevation difference for grid cells - average</labl>
+			<respUnit>Hidden Dimension of Poverty Dataset (World Bank)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="1339.25805664062" max="1046065"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Cross-section / Annual</notes>
+		</var>
+		<var ID="V27" name="pasture_pct" files="F1" dcml="0" intrvl="contin">
+			<location StartPos="298" EndPos="313" width="16" RecSegNo="1"></location>
+			<labl>Percentage occurrence of pasture (FAO)</labl>
+			<respUnit>Hidden Dimension of Poverty Dataset (World Bank)</respUnit>
+			<valrng>
+				<range UNITS="REAL" min="0" max="99.5977020263672"></range>
+			</valrng>
+			<sumStat type="vald">183596</sumStat>
+			<sumStat type="invd">0</sumStat>
+			<sumStat type="min">0</sumStat>
+			<sumStat type="max">99.598</sumStat>
+			<varFormat type="numeric" schema="other"></varFormat>
+			<notes>Frequency: Cross-section / Annual</notes>
+		</var>
+	</dataDscr>
+</codeBook>

@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<codeBook version="2.5" ID="WLD_2023_RTFX_v01_M" xml-lang="en" xmlns="ddi:codebook:2_5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="ddi:codebook:2_5 https://ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd">
+<docDscr>
+  <citation>
+    <titlStmt>
+      <IDNo></IDNo>
+      <titl></titl>
+    </titlStmt>
+    <prodStmt>
+      <producer></producer>
+      <prodDate date="">
+        <_value></_value>
+      </prodDate>
+      <software version="v5">NADA</software>
+    </prodStmt>
+    <verStmt>
+      <version></version>
+    </verStmt>
+  </citation>
+</docDscr>
+<stdyDscr>
+  <citation>
+    <titlStmt>
+      <titl>Monthly currency exchange rate estimates by market</titl>
+      <subTitl>25 countries, 1369 markets, 2007/01/01-2024/01/01, version 2024/01/22</subTitl>
+      <altTitl>Real Time FX Rates</altTitl>
+      <parTitl/>
+      <IDNo>WLD_2023_RTFX_v01_M</IDNo>
+    </titlStmt>
+    <rspStmt>
+      <AuthEnty affiliation="World Bank, Development Data Group (DECDG)">Bo Pieter Johannes Andrée</AuthEnty>
+      <othId role="Source of market price data" affiliation="United Nations" email="">
+        <p>World Food Programme (WFP)</p>
+      </othId>
+      <othId role="Source of market price data" affiliation="United Nations" email="">
+        <p>Food and Agriculture Organization (FAO)</p>
+      </othId>
+    </rspStmt>
+    <prodStmt>
+      <copyright/>
+      <software version="beta" date="2024-01-25">MetadataEditor</software>
+      <prodDate/>
+      <prodPlac/>
+      <fundAg abbr="" role="Support to data analytics">Foreign, Commonwealth &amp; Development Office</fundAg>
+      <fundAg abbr="" role="Data documentation and dissemination (FCV Data Platform)">Foreign, Commonwealth &amp; Development Office</fundAg>
+      <fundAg abbr="" role="Support to methodological development in low data regions">Department of Foreign Affairs and Trade</fundAg>
+      <fundAg abbr="" role="Support to methodological development in low data regions">Department of Foreign Affairs and Trade</fundAg>
+      <fundAg abbr="" role="Expansion of coverage and maintenance">Federal Ministry for Economic Cooperation and Development as part of the World Bank’s Food Systems 2030 Multi-Donor Trust Fund</fundAg>
+      <fundAg abbr="" role="Expansion of coverage and maintenance">Federal Ministry for Economic Cooperation and Development as part of the World Bank’s Food Systems 2030 Multi-Donor Trust Fund</fundAg>
+      <grantNo/>
+      <grantNo>KP-P174529-KMCE-TF0B4149</grantNo>
+      <grantNo>TF0B6892</grantNo>
+      <grantNo>TF0B6579</grantNo>
+      <grantNo>TF073570</grantNo>
+      <grantNo>TF0C0728</grantNo>
+    </prodStmt>
+    <distStmt>
+      <depDate date=""/>
+      <distDate date=""/>
+    </distStmt>
+    <serStmt>
+      <serName>Monthly currency exchange rate estimates in fragile countries</serName>
+      <serInfo><![CDATA[Real Time Prices (RTP) is a live dataset compiled and updated weekly by the World Bank Development Economics Data Group (DECDG) using a combination of direct price measurement and Machine Learning estimation of missing price data. The historical and current estimates are based on price information gathered from the World Food Program (WFP), UN-Food and Agricultural Organization (FAO), select National Statistical Offices, and are continually updated and revised as more price information becomes available. Real-time exchange rate data used in this process are from official and public sources.
+      
+RTP consists of three sub-series, Real Time Food Prices (RTFP) includes prices on a variety of food items that primarily include country-specific staple foods, Real Time Energy Prices (RTEP) includes fuel prices, and Real Time Exchange Rates (RTFX) and includes unofficial exchange rate estimates as well as possible other unofficial deflators.
+ - RTFP: https://microdata.worldbank.org/index.php/catalog/study/WLD_2021_RTFP_v02_M 
+ - RTEP: https://microdata.worldbank.org/index.php/catalog/study/WLD_2023_RTEP_v01_M 
+ - RTFX: https://microdata.worldbank.org/index.php/catalog/study/WLD_2023_RTFX_v01_M 
+ 
+To produce smooth price series, outliers in the data are often adjusted using non-parametric density estimation and other techniques. Generalized Auto-Regressive Conditional Heteroskedasticity models are used to estimate intra-month price ranges. These models allow for excess kurtosis using a Generalized Error Distribution (GED). Open, High, Low, and Close price estimates are provided based on the modeled time-varying price distributions.
+      
+Data are produced from 2007 to the present and estimates are given for individual commodity items at geo-referenced market locations. Predicted data for missing entries are based on exchange rates, and price data available either at other market locations or from related price items.
+      
+RTP estimates of historical and current prices may serve as proxies for sub-national price inflation series or substitute national-level Consumer Price Inflation (CPI) indicators when complete information is unavailable. Therefore, RTP data may differ from other sources with official data, including the World Bank’s International Comparison Program (ICP) or inflation series reported in the World Development Indicators.
+      
+The following datasets are part of this sub-series: 
+
+ - All countries: https://microdata.worldbank.org/index.php/catalog/study/WLD_2023_RTFX_v01_M 
+ - Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2023_RTFX_v01_M 
+ - Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2023_RTFX_v01_M 
+ - Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2023_RTFX_v01_M 
+ - Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2023_RTFX_v01_M 
+ - Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2023_RTFX_v01_M 
+ - Congo, Dem. Rep.: https://microdata.worldbank.org/index.php/catalog/study/COD_2023_RTFX_v01_M 
+ - Congo, Rep.: https://microdata.worldbank.org/index.php/catalog/study/COG_2023_RTFX_v01_M 
+ - Gambia, The: https://microdata.worldbank.org/index.php/catalog/study/GMB_2023_RTFX_v01_M 
+ - Guinea-Bissau: https://microdata.worldbank.org/index.php/catalog/study/GNB_2023_RTFX_v01_M 
+ - Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2023_RTFX_v01_M 
+ - Iraq: https://microdata.worldbank.org/index.php/catalog/study/IRQ_2023_RTFX_v01_M 
+ - Lao PDR: https://microdata.worldbank.org/index.php/catalog/study/LAO_2023_RTFX_v01_M 
+ - Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2023_RTFX_v01_M 
+ - Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2023_RTFX_v01_M 
+ - Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2023_RTFX_v01_M 
+ - Myanmar: https://microdata.worldbank.org/index.php/catalog/study/MMR_2023_RTFX_v01_M 
+ - Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2023_RTFX_v01_M 
+ - Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2023_RTFX_v01_M 
+ - Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2023_RTFX_v01_M 
+ - Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2023_RTFX_v01_M 
+ - Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2023_RTFX_v01_M 
+ - South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2023_RTFX_v01_M 
+ - Syrian Arab Republic: https://microdata.worldbank.org/index.php/catalog/study/SYR_2023_RTFX_v01_M 
+ - Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2023_RTFX_v01_M 
+ - Yemen, Rep.: https://microdata.worldbank.org/index.php/catalog/study/YEM_2023_RTFX_v01_M 
+]]></serInfo>
+    </serStmt>
+    <verStmt>
+      <version date="2024/01/22"/>
+      <verResp>FCV Data Platform</verResp>
+      <notes><![CDATA[]]></notes>
+    </verStmt>
+    <biblCit format=""><![CDATA[]]></biblCit>
+    <notes><![CDATA[]]></notes>
+  </citation>
+  <studyAuthorization date="">
+    <authorizationStatement><![CDATA[]]></authorizationStatement>
+  </studyAuthorization>
+  <stdyInfo>
+    <studyBudget><![CDATA[]]></studyBudget>
+    <subject>
+      <keyword vocab="" vocabURI="">Foreign Exchange Monitor</keyword>
+      <keyword vocab="" vocabURI="">FXM</keyword>
+      <keyword vocab="" vocabURI="">Real Time Foreign Exchange Rates</keyword>
+      <keyword vocab="" vocabURI="">RTFX</keyword>
+      <keyword vocab="" vocabURI="">Inflation</keyword>
+      <keyword vocab="" vocabURI="">FCV</keyword>
+      <keyword vocab="" vocabURI="">Real-time exchange rate data</keyword>
+      <keyword vocab="" vocabURI="">Inflation series</keyword>
+      <keyword vocab="" vocabURI="">Market prices</keyword>
+      <keyword vocab="" vocabURI="">Price analysis</keyword>
+      <keyword vocab="" vocabURI="">Real-time data</keyword>
+      <keyword vocab="" vocabURI="">National prices</keyword>
+      <keyword vocab="" vocabURI="">International prices</keyword>
+      <keyword vocab="" vocabURI="">Price fluctuations</keyword>
+      <keyword vocab="" vocabURI="">Price trends</keyword>
+      <keyword vocab="" vocabURI="">Price Volatility</keyword>
+    </subject>
+    <abstract><![CDATA[Currency exchange rate is an important metric to inform economic policy but traditional sources are often produced with delay during crises and only at an aggregate level. This may poorly reflect the actual rate trends in rural or poverty-stricken areas, where large populations reside in fragile situations.
+                    This data set includes currency exchange rate estimates and is intended to help gain insight in price developments beyond what can be formally measured by traditional methods. The estimates are generated using a machine-learning approach that imputes ongoing subnational price surveys, often with accuracy similar to direct measurement of prices. The data set provides new opportunities to investigate local price dynamics in areas where populations are sensitive to localized price shocks and where traditional data are not available.]]></abstract>
+    <sumDscr>
+      <timePrd date="2007/01/01" event="start" cycle=""/>
+      <timePrd date="2024/01/01" event="end" cycle=""/>
+      <collDate date="2007/01/01" event="start" cycle=""/>
+      <collDate date="2024/01/01" event="end" cycle=""/>
+      <nation abbr="AFG">Afghanistan</nation>
+      <nation abbr="BDI">Burundi</nation>
+      <nation abbr="BFA">Burkina Faso</nation>
+      <nation abbr="CAF">Central African Republic</nation>
+      <nation abbr="CMR">Cameroon</nation>
+      <nation abbr="COD">Congo, Dem. Rep.</nation>
+      <nation abbr="COG">Congo, Rep.</nation>
+      <nation abbr="GMB">Gambia, The</nation>
+      <nation abbr="GNB">Guinea-Bissau</nation>
+      <nation abbr="HTI">Haiti</nation>
+      <nation abbr="IRQ">Iraq</nation>
+      <nation abbr="LAO">Lao PDR</nation>
+      <nation abbr="LBN">Lebanon</nation>
+      <nation abbr="LBR">Liberia</nation>
+      <nation abbr="MLI">Mali</nation>
+      <nation abbr="MMR">Myanmar</nation>
+      <nation abbr="MOZ">Mozambique</nation>
+      <nation abbr="NER">Niger</nation>
+      <nation abbr="NGA">Nigeria</nation>
+      <nation abbr="SDN">Sudan</nation>
+      <nation abbr="SOM">Somalia</nation>
+      <nation abbr="SSD">South Sudan</nation>
+      <nation abbr="SYR">Syrian Arab Republic</nation>
+      <nation abbr="TCD">Chad</nation>
+      <nation abbr="YEM">Yemen, Rep.</nation>
+      <geogCover/>
+      <geogCoverNote>The data cover the following sub-national areas: Badakhshan, Badghis, Baghlan, Balkh, Bamyan, Daykundi, Farah, Faryab, Paktya, Ghazni, Ghor, Hilmand, Hirat, Nangarhar, Jawzjan, Kabul, Kandahar, Kapisa, Khost, Kunar, Kunduz, Laghman, Logar, Wardak, Nimroz, Nuristan, Paktika, Panjsher, Parwan, Samangan, Sar-e-pul, Takhar, Uruzgan, Zabul, Market Average, Kayanza, Ruyigi, Bubanza, Karuzi, Bujumbura Mairie, Muramvya, Gitega, Rumonge, Bururi, Kirundo, Cankuzo, Cibitoke, Muyinga, Rutana, Bujumbura Rural, Makamba, Ngozi, Mwaro, SAHEL, CASCADES, SUD-OUEST, EST, BOUCLE DU MOUHOUN, CENTRE-NORD, PLATEAU-CENTRAL, HAUTS-BASSINS, CENTRE, NORD, CENTRE-SUD, CENTRE-OUEST, CENTRE-EST, Ouaka, Mbomou, Bangui, Nana-Mambéré, Ouham, Sangha-Mbaéré, Ombella M'Poko, Mambéré-Kadéï, Vakaga, Ouham Pendé, Lobaye, Haute-Kotto, Kémo, Nana-Gribizi, Bamingui-Bangoran, Haut-Mbomou, Nord, Extrême-Nord, Ouest, Nord-Ouest, Adamaoua, Sud-Ouest, Est, Littoral, Centre, Haut-Uele, Nord-Kivu, Ituri, Kwilu, Kasai, Sud-Kivu, Kongo-Central, Sud-Ubangi, Kasai-Central, Tanganyika, Lualaba, Nord-Ubangi, Kwango, Haut-Lomami, Maniema, Kinshasa, Tshopo, Haut-Katanga, Equateur, Kasai-Oriental, Lomami, Bas-Uele, Likouala, Brazzaville, Point-Noire, Pool, Bouenza, Cuvette, Lekoumou, Kanifing Municipal Council, Central River, Upper River, West Coast, North Bank, Lower River, Bafata, Tombali, Cacheu, Sector Autonomo De Bissau, Biombo, Oio, Gabu, Bolama, Quinara, North, South, Artibonite, South-East, Grande'Anse, North-East, West, North-West, Anbar, Babil, Baghdad, Basrah, Diyala, Dahuk, Erbil, Ninewa, Kerbala, Kirkuk, Missan, Muthanna, Najaf, Qadissiya, Salah al-Din, Sulaymaniyah, Thi-Qar, Wassit, Attapeu, Bokeo, Bolikhamxai, Champasack, Houaphan, Khammouan, Louangphabang, Louangnamtha, Oudomxai, Phongsaly, Salavan, Savannakhet, Sekong, Vientiane Capital, Vientiane, Xaignabouly, Xiengkhouang, Akkar, Mount Lebanon, Baalbek-El Hermel, Beirut, El Nabatieh, , Bekaa, Nimba, Grand Kru, Grand Cape Mount, Gbarpolu, Grand Bassa, Rivercess, Montserrado, River Gee, Lofa, Bong, Sinoe, Maryland, Margibi, Grand Gedeh, Bomi, Kidal, Gao, Tombouctou, Bamako, Kayes, Koulikoro, Mopti, Segou, Sikasso, Yangon, Rakhine, Shan (North), Kayin, Kachin, Mon, Tanintharyi, Mandalay, Shan (South), Shan (East), Chin, Magway, Sagaing, Kayah, Zambezia, Cabo_Delgado, Tete, Manica, Sofala, Maputo, Gaza, Niassa, Inhambane, Maputo City, Nampula, Tillaberi, Tahoua, Agadez, Zinder, Dosso, Niamey, Maradi, Diffa, Abia, Borno, Yobe, Katsina, Kano, Kaduna, Gombe, Jigawa, Kebbi, Oyo, Zamfara, Lagos, Adamawa, North Darfur, Blue Nile, Northern, Nile, Eastern Darfur, West Kordofan, Gedaref, West Darfur, North Kordofan, South Kordofan, Kassala, Khartoum, White Nile, South Darfur, Red Sea, Sennar, Al Gezira, Central Darfur, Shabelle Hoose, Juba Hoose, Bay, Banadir, Shabelle Dhexe, Gedo, Hiraan, Woqooyi Galbeed, Awdal, Bari, Juba Dhexe, Togdheer, Nugaal, Galgaduud, Bakool, Sanaag, Mudug, Sool, Warrap, Jonglei, Unity, Northern Bahr el Ghazal, Upper Nile, Western Bahr el Ghazal, Eastern Equatoria, Central Equatoria, Western Equatoria, Lakes, Aleppo, Dar'a, Quneitra, Homs, Deir-ez-Zor, Damascus, Ar-Raqqa, Al-Hasakeh, Hama, As-Sweida, Rural Damascus, Tartous, Idleb, Lattakia, Ouaddai, Salamat, Wadi Fira, Sila, Ennedi Est, Batha, Tibesti, Logone Oriental, Logone Occidental, Guera, Hadjer Lamis, Lac, Mayo Kebbi Est, Chari Baguirmi, Ennedi Ouest, Borkou, Tandjile, Mandoul, Moyen Chari, Mayo Kebbi Ouest, Kanem, Barh El Gazal, Ndjaména, Al Dhale'e, Aden, Al Bayda, Al Maharah, Lahj, Al Jawf, Al Hudaydah, Raymah, Amran, Shabwah, Dhamar, Hajjah, Ibb, Sana'a, Al Mahwit, Marib, Hadramaut, Sa'ada, Amanat Al Asimah, Socotra, Taizz, Abyan</geogCoverNote>
+      <geogUnit>Sub-national level, Admin 2 (selected)</geogUnit>
+      <anlyUnit><![CDATA[]]></anlyUnit>
+      <universe><![CDATA[]]></universe>
+      <dataKind/>
+    </sumDscr>
+    <qualityStatement>
+      <standardsCompliance>
+        <complianceDescription/>
+      </standardsCompliance>
+      <otherQualityStatement/>
+    </qualityStatement>
+    <notes><![CDATA[List of products included in estimates (not all products are included in country-level estimates): exchange rate unofficial, milling cost wheat, wage non qualified labour, wage non qualified labour non agricultural, wage qualified labour]]></notes>
+    <exPostEvaluation completionDate="" type="">
+      <evaluationProcess/>
+      <outcomes/>
+    </exPostEvaluation>
+  </stdyInfo>
+  <method>
+    <dataColl>
+      <timeMeth/>
+      <frequenc/>
+      <sampProc><![CDATA[]]></sampProc>
+      <sampleFrame>
+        <sampleFrameName/>
+        <custodian/>
+        <universe/>
+        <frameUnit isPrimary="">
+          <unitType numberOfUnits=""/>
+        </frameUnit>
+        <updateProcedure/>
+      </sampleFrame>
+      <deviat/>
+      <resInstru><![CDATA[]]></resInstru>
+      <instrumentDevelopment type=""/>
+      <sources>
+        <dataSrc>World Food Programme (WFP)</dataSrc>
+        <srcOrig>https://data.humdata.org/organization/wfp?vocab_Topics=prices</srcOrig>
+        <srcChar>World Food Programme (WFP); data published in the Humanitarian Data Exchange (HDX) data catalog at https://data.humdata.org/</srcChar>
+      </sources>
+      <sources>
+        <dataSrc>Food and Agriculture Organization (FAO)</dataSrc>
+        <srcOrig>https://fpma.fao.org/giews/fpmat4/#/dashboard/tool/domestic</srcOrig>
+        <srcChar>Local exchange rates and implied exchange rates data derived from commodity pairs published by FAO through the Food Price Monitoring and Analysis (FMPA) Tool</srcChar>
+      </sources>
+      <collSitu><![CDATA[]]></collSitu>
+      <actMin><![CDATA[]]></actMin>
+      <ConOps><![CDATA[]]></ConOps>
+      <weight><![CDATA[]]></weight>
+      <cleanOps><![CDATA[]]></cleanOps>
+    </dataColl>
+    <notes><![CDATA[Information on the model used for Afghanistan (see working paper for more information)
+Components: Bread (1 KG, Index Weight = 1), Rice (Low Quality) (1 KG, Index Weight = 1), Wheat (1 KG, Index Weight = 1)
+Currency: AFN
+Number of markets used: 40
+Number of markets covered: 40
+Number of observations (other): exchange_rate_wfp: 2077, fuel_diesel: 2098, wage_non_qualified_labour_non_agricultural: 2066, wage_qualified_labour: 2084
+R squared individual other items: exchange_rate_wfp: 1, fuel_diesel: 0.97, wage_non_qualified_labour_non_agricultural: 0.97, wage_qualified_labour: 0.98
+Index confidence score: 0.92
+Imputation model: bread: cubist (Andree, 2021), rice: two-stage cubist (Andree and Pape, 2023), wheat: two-stage cubist (Andree and Pape, 2023), bread: cubist (Andree, 2021), rice: two-stage cubist (Andree and Pape, 2023), wheat: two-stage cubist (Andree and Pape, 2023), bread: cubist (Andree, 2021)
+ 
+
+Information on the model used for Burundi (see working paper for more information)
+Components: Bananas (1 KG, Index Weight = 1), Beans (1 KG, Index Weight = 1), Cassava Flour (1 KG, Index Weight = 1), Maize (White) (1 KG, Index Weight = 1), Maize Flour (1 KG, Index Weight = 1), Meat (Goat) (1 KG, Index Weight = 1), Onions (1 KG, Index Weight = 1), Sweet Potatoes (1 KG, Index Weight = 1), Rice (Low Quality, Local) (1 KG, Index Weight = 1), Tomatoes (1 KG, Index Weight = 1)
+Currency: BIF
+Number of markets used: 72
+Number of markets covered: 72
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.9
+Imputation model: bananas: two-stage cubist (Andree and Pape, 2023), beans: cubist (Andree, 2021), cassava_flour: cubist (Andree, 2021), maize: cubist (Andree, 2021), maize_flour: two-stage cubist (Andree and Pape, 2023), meat_goat: two-stage cubist (Andree and Pape, 2023), onions: two-stage cubist (Andree and Pape, 2023), potatoes: cubist (Andree, 2021), rice: cubist (Andree, 2021), tomatoes: two-stage cubist (Andree and Pape, 2023)
+ 
+
+Information on the model used for Burkina Faso (see working paper for more information)
+Components: Maize (White) (1 KG, Index Weight = 1), Millet (1 KG, Index Weight = 1), Sorghum (White) (1 KG, Index Weight = 1)
+Currency: XOF
+Number of markets used: 64
+Number of markets covered: 64
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.83
+Imputation model: maize: cubist (Andree, 2021), millet: cubist (Andree, 2021), sorghum: cubist (Andree, 2021)
+ 
+
+Information on the model used for Central African Republic (see working paper for more information)
+Components: Cassava (Cossette) (1 KG, Index Weight = 1), Maize (1 KG, Index Weight = 1), Meat (Beef) (1 KG, Index Weight = 1), Oil (Palm) (1 L, Index Weight = 1), Rice (1 KG, Index Weight = 1)
+Currency: XAF
+Number of markets used: 42
+Number of markets covered: 42
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.89
+Imputation model: cassava: cubist (Andree, 2021), maize: cubist (Andree, 2021), meat_beef: cubist (Andree, 2021), oil: two-stage cubist (Andree and Pape, 2023), rice: cubist (Andree, 2021)
+ 
+
+Information on the model used for Cameroon (see working paper for more information)
+Components: Bananas (12 KG, Index Weight = 0.08), Cassava (Fresh) (5 KG, Index Weight = 0.2), Fish (Mackerel, Fresh) (1 KG, Index Weight = 1), Maize (White) (1 KG, Index Weight = 1), Meat (Beef) (1 KG, Index Weight = 1), Oil (Palm) (1 L, Index Weight = 1), Rice (Long Grain, Imported) (1 KG, Index Weight = 1), Sorghum (Red) (100 KG, Index Weight = 0.01), Wheat Flour (1 KG, Index Weight = 1)
+Currency: XAF
+Number of markets used: 83
+Number of markets covered: 83
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.97
+Imputation model: bananas: two-stage cubist (Andree and Pape, 2023), cassava: two-stage cubist (Andree and Pape, 2023), fish_mackerel: two-stage cubist (Andree and Pape, 2023), maize: two-stage cubist (Andree and Pape, 2023), meat_beef: two-stage cubist (Andree and Pape, 2023), oil: two-stage cubist (Andree and Pape, 2023), rice: two-stage cubist (Andree and Pape, 2023), sorghum: two-stage cubist (Andree and Pape, 2023), wheat_flour: two-stage cubist (Andree and Pape, 2023)
+ 
+
+Information on the model used for Congo, Dem. Rep. (see working paper for more information)
+Components: Beans (1 KG, Index Weight = 1), Cassava (Cossette) (1 KG, Index Weight = 1), Cassava Flour (1 KG, Index Weight = 1), Fish (Fresh) (1 KG, Index Weight = 1), Fish (Salted) (1 KG, Index Weight = 1), Fish (Smoked) (1 KG, Index Weight = 1), Maize (1 KG, Index Weight = 1), Maize Meal (1 KG, Index Weight = 1), Meat (Beef) (1 KG, Index Weight = 1), Meat (Chicken) (1 KG, Index Weight = 1), Meat (Goat, With Bones) (1 KG, Index Weight = 1), Oil (Palm) (1 L, Index Weight = 1), Plantains (1 KG, Index Weight = 1), Rice (Local) (1 KG, Index Weight = 1), Salt (1 KG, Index Weight = 1), Sugar (1 KG, Index Weight = 1), Wheat Flour (1 KG, Index Weight = 1)
+Currency: CDF
+Number of markets used: 86
+Number of markets covered: 86
+Number of observations (other): exchange_rate_wfp: 2977
+R squared individual other items: exchange_rate_wfp: 0.98
+Index confidence score: 0.94
+Imputation model: beans: cubist (Andree, 2021), cassava: cubist (Andree, 2021), cassava_flour: cubist (Andree, 2021), fish: cubist (Andree, 2021), fish_salted: cubist (Andree, 2021), fish_smoked: cubist (Andree, 2021), maize: cubist (Andree, 2021), maize_meal: two-stage cubist (Andree and Pape, 2023), meat_beef: cubist (Andree, 2021), meat_chicken: two-stage cubist (Andree and Pape, 2023), meat_goat: cubist (Andree, 2021), oil: cubist (Andree, 2021), plantains: cubist (Andree, 2021), rice: cubist (Andree, 2021), salt: cubist (Andree, 2021), sugar: cubist (Andree, 2021), wheat_flour: cubist (Andree, 2021), beans: cubist (Andree, 2021)
+ 
+
+Information on the model used for Congo, Rep. (see working paper for more information)
+Components: Beans (White) (1 KG, Index Weight = 1), Cassava Flour (1 KG, Index Weight = 1), Oil (Vegetable) (1 L, Index Weight = 1), Rice (Mixed, Low Quality) (1 KG, Index Weight = 1)
+Currency: XAF
+Number of markets used: 13
+Number of markets covered: 13
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.84
+Imputation model: beans: two-stage cubist (Andree and Pape, 2023), cassava_flour: two-stage cubist (Andree and Pape, 2023), oil: two-stage cubist (Andree and Pape, 2023), rice: two-stage cubist (Andree and Pape, 2023)
+ 
+
+Information on the model used for Gambia, The (see working paper for more information)
+Components: Apples (Red) (1 KG, Index Weight = 1), Bananas (1 KG, Index Weight = 1), Beans (Dry) (1 KG, Index Weight = 1), Bread (1 KG, Index Weight = 1), Cabbage (1 KG, Index Weight = 1), Carrots (1 KG, Index Weight = 1), Cassava (1 KG, Index Weight = 1), Coffee (Instant) (1 Unit, Index Weight = 1), Eggs (1 Unit, Index Weight = 12), Fish (Bonga) (1 KG, Index Weight = 1), Garlic (1 KG, Index Weight = 1), Groundnuts (Shelled) (1 KG, Index Weight = 1), Maize (1 KG, Index Weight = 1), Meat (Beef) (1 KG, Index Weight = 1), Meat (Chicken) (1 KG, Index Weight = 1), Milk (1 KG, Index Weight = 1), Millet (1 KG, Index Weight = 1), Oil (Vegetable) (1 L, Index Weight = 1), Onions (1 KG, Index Weight = 1), Oranges (Big Size) (1 KG, Index Weight = 1), Potatoes (Irish) (1 KG, Index Weight = 1), Rice (Small Grain, Imported) (1 KG, Index Weight = 1), Salt (1 KG, Index Weight = 1), Sugar (1 KG, Index Weight = 1), Tea (1 Unit, Index Weight = 1), Tomatoes (1 KG, Index Weight = 1)
+Currency: GMD
+Number of markets used: 28
+Number of markets covered: 28
+Number of observations (other): fuel_diesel: 1756, fuel_petrol_gasoline: 1732
+R squared individual other items: fuel_diesel: 0.98, fuel_petrol_gasoline: 0.98
+Index confidence score: 0.94
+Imputation model: apples: two-stage cubist (Andree and Pape, 2023), bananas: two-stage cubist (Andree and Pape, 2023), beans: two-stage cubist (Andree and Pape, 2023), bread: two-stage cubist (Andree and Pape, 2023), cabbage: two-stage cubist (Andree and Pape, 2023), carrots: two-stage cubist (Andree and Pape, 2023), cassava: two-stage cubist (Andree and Pape, 2023), coffee_instant: two-stage cubist (Andree and Pape, 2023), eggs: two-stage cubist (Andree and Pape, 2023), fish: two-stage cubist (Andree and Pape, 2023), garlic: two-stage cubist (Andree and Pape, 2023), groundnuts: two-stage cubist (Andree and Pape, 2023), maize: two-stage cubist (Andree and Pape, 2023), meat_beef: cubist (Andree, 2021), meat_chicken: two-stage cubist (Andree and Pape, 2023), milk: two-stage cubist (Andree and Pape, 2023), millet: two-stage cubist (Andree and Pape, 2023), oil: two-stage cubist (Andree and Pape, 2023), onions: cubist (Andree, 2021), oranges: two-stage cubist (Andree and Pape, 2023), potatoes: two-stage cubist (Andree and Pape, 2023), rice: two-stage cubist (Andree and Pape, 2023), salt: two-stage cubist (Andree and Pape, 2023), sugar: cubist (Andree, 2021), tea: two-stage cubist (Andree and Pape, 2023), tomatoes: two-stage cubist (Andree and Pape, 2023), apples: two-stage cubist (Andree and Pape, 2023), bananas: two-stage cubist (Andree and Pape, 2023)
+ 
+
+Information on the model used for Guinea-Bissau (see working paper for more information)
+Components: Millet (1 KG, Index Weight = 1), Oil (Vegetable, Imported) (1 L, Index Weight = 1), Rice (Imported) (1 KG, Index Weight = 1), Sorghum (1 KG, Index Weight = 1), Sugar (1 KG, Index Weight = 1)
+Currency: XOF
+Number of markets used: 45
+Number of markets covered: 45
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.88
+Imputation model: millet: cubist (Andree, 2021), oil: cubist (Andree, 2021), rice: cubist (Andree, 2021), sorghum: cubist (Andree, 2021), sugar: cubist (Andree, 2021)
+ 
+
+Information on the model used for Haiti (see working paper for more information)
+Components: Beans (Black) (1 Marmite, Index Weight = 0.37), Maize Meal (Local) (1 Marmite, Index Weight = 0.37), Oil (Vegetable, Imported) (1 Gallon, Index Weight = 0.26), Pasta (350 G, Index Weight = 2.86), Rice (Tchako) (1 Marmite, Index Weight = 0.37), Sorghum (1 Marmite, Index Weight = 0.37), Sugar (White) (1 Marmite, Index Weight = 0.37), Wheat Flour (Imported) (1 Marmite, Index Weight = 0.37)
+Currency: HTG
+Number of markets used: 9
+Number of markets covered: 9
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.95
+Imputation model: beans: two-stage cubist (Andree and Pape, 2023), maize_meal: cubist (Andree, 2021), oil: two-stage cubist (Andree and Pape, 2023), pasta: two-stage cubist (Andree and Pape, 2023), rice: cubist (Andree, 2021), sorghum: two-stage cubist (Andree and Pape, 2023), sugar: two-stage cubist (Andree and Pape, 2023), wheat_flour: cubist (Andree, 2021)
+ 
+
+Information on the model used for Iraq (see working paper for more information)
+Components: Beans (White) (1 KG, Index Weight = 1), Bread (Khoboz) (1 Unit, Index Weight = 1), Cheese (Local) (1 KG, Index Weight = 1), Dates (1 KG, Index Weight = 1), Eggs (1 Unit, Index Weight = 12), Fish (1 KG, Index Weight = 1), Lentils (1 KG, Index Weight = 1), Meat (Beef) (1 KG, Index Weight = 1), Meat (Chicken) (1 KG, Index Weight = 1), Milk (Powder) (1 KG, Index Weight = 1), Oil (Vegetable) (1 L, Index Weight = 1), Potatoes (1 KG, Index Weight = 1), Rice (1 KG, Index Weight = 1), Salt (Iodised) (1 KG, Index Weight = 1), Sugar (1 KG, Index Weight = 1), Tea (1 KG, Index Weight = 1), Tomatoes (1 KG, Index Weight = 1), Wheat Flour (1 KG, Index Weight = 1)
+Currency: IQD
+Number of markets used: 20
+Number of markets covered: 20
+Number of observations (other): fuel_gas: 1234, fuel_kerosene: 1299, fuel_petrol_gasoline: 1264, wage_non_qualified_labour: 1232
+R squared individual other items: fuel_gas: 0.99, fuel_kerosene: 0.97, fuel_petrol_gasoline: 0.99, wage_non_qualified_labour: 0.99
+Index confidence score: 0.97
+Imputation model: beans: two-stage cubist (Andree and Pape, 2023), bread: cubist (Andree, 2021), cheese: two-stage cubist (Andree and Pape, 2023), dates: two-stage cubist (Andree and Pape, 2023), eggs: two-stage cubist (Andree and Pape, 2023), fish: two-stage cubist (Andree and Pape, 2023), lentils: two-stage cubist (Andree and Pape, 2023), meat_beef: two-stage cubist (Andree and Pape, 2023), meat_chicken: two-stage cubist (Andree and Pape, 2023), milk: two-stage cubist (Andree and Pape, 2023), oil: two-stage cubist (Andree and Pape, 2023), potatoes: two-stage cubist (Andree and Pape, 2023), rice: two-stage cubist (Andree and Pape, 2023), salt: cubist (Andree, 2021), sugar: two-stage cubist (Andree and Pape, 2023), tea: cubist (Andree, 2021), tomatoes: two-stage cubist (Andree and Pape, 2023), wheat_flour: cubist (Andree, 2021), beans: two-stage cubist (Andree and Pape, 2023), bread: two-stage cubist (Andree and Pape, 2023), cheese: two-stage cubist (Andree and Pape, 2023), dates: cubist (Andree, 2021)
+ 
+
+Information on the model used for Lao PDR (see working paper for more information)
+Components: Eggs (1 Unit, Index Weight = 12), Fish (Catfish) (1 KG, Index Weight = 1), Fish (Tilapia, Farmed) (1 KG, Index Weight = 1), Garlic (Small) (1 KG, Index Weight = 1), Meat (Beef, First Quality) (1 KG, Index Weight = 1), Meat (Buffalo, Second Quality) (1 KG, Index Weight = 1), Meat (Chicken) (1 KG, Index Weight = 1), Meat (Pork, First Quality) (1 KG, Index Weight = 1), Oil (Palm) (1 L, Index Weight = 1), Rice (Glutinous, Second Quality) (1 KG, Index Weight = 1), Sugar (Brown) (1 KG, Index Weight = 1)
+Currency: LAK
+Number of markets used: 17
+Number of markets covered: 17
+Number of observations (other): fuel_diesel: 1466, fuel_petrol_gasoline: 1510
+R squared individual other items: fuel_diesel: 0.9, fuel_petrol_gasoline: 0.96
+Index confidence score: 0.99
+Imputation model: eggs: cubist (Andree, 2021), fish_catfish: two-stage cubist (Andree and Pape, 2023), fish_tilapia: two-stage cubist (Andree and Pape, 2023), garlic: two-stage cubist (Andree and Pape, 2023), meat_beef: two-stage cubist (Andree and Pape, 2023), meat_buffalo: two-stage cubist (Andree and Pape, 2023), meat_chicken: cubist (Andree, 2021), meat_pork: cubist (Andree, 2021), oil: cubist (Andree, 2021), rice: cubist (Andree, 2021), sugar: two-stage cubist (Andree and Pape, 2023), eggs: cubist (Andree, 2021), fish_catfish: cubist (Andree, 2021)
+ 
+
+Information on the model used for Lebanon (see working paper for more information)
+Components: Beans (White) (1 KG, Index Weight = 1), Bread (Pita) (1 KG, Index Weight = 1), Bulgur (Brown) (1 KG, Index Weight = 1), Cheese (Picon) (160 G, Index Weight = 6.25), Chickpeas (1 KG, Index Weight = 1), Eggs (30 pcs, Index Weight = 0.33), Fish (Sardine, Canned) (125 G, Index Weight = 8), Fish (Tuna, Canned) (185 G, Index Weight = 5.41), Lentils (Red) (1 KG, Index Weight = 1), Lettuce (1 Head, Index Weight = 2), Meat (Beef, Canned) (200 G, Index Weight = 5), Milk (Powder) (900 G, Index Weight = 1.11), Oil (Sunflower) (5 L, Index Weight = 0.2), Pasta (Spaghetti) (1 KG, Index Weight = 1), Rice (Imported, Egyptian) (1 KG, Index Weight = 1), Salt (1 KG, Index Weight = 1), Sugar (White) (1 KG, Index Weight = 1), Tomatoes (Paste) (1.3 KG, Index Weight = 0.77), Wheat Flour (1 KG, Index Weight = 1)
+Currency: LBP
+Number of markets used: 26
+Number of markets covered: 26
+Number of observations (other): fuel_diesel: 1859, fuel_gas: 1881, fuel_petrol_gasoline_95_octane: 1806
+R squared individual other items: fuel_diesel: 0.98, fuel_gas: 0.98, fuel_petrol_gasoline_95_octane: 0.98
+Index confidence score: 0.95
+Imputation model: beans: cubist (Andree, 2021), bread: cubist (Andree, 2021), bulgur: cubist (Andree, 2021), cheese: cubist (Andree, 2021), chickpeas: two-stage cubist (Andree and Pape, 2023), eggs: cubist (Andree, 2021), fish_sardine_canned: two-stage cubist (Andree and Pape, 2023), fish_tuna_canned: cubist (Andree, 2021), lentils: two-stage cubist (Andree and Pape, 2023), lettuce: two-stage cubist (Andree and Pape, 2023), meat_beef_canned: two-stage cubist (Andree and Pape, 2023), milk: two-stage cubist (Andree and Pape, 2023), oil: two-stage cubist (Andree and Pape, 2023), pasta: cubist (Andree, 2021), rice: cubist (Andree, 2021), salt: cubist (Andree, 2021), sugar: cubist (Andree, 2021), tomatoes_paste: cubist (Andree, 2021), wheat_flour: cubist (Andree, 2021), beans: cubist (Andree, 2021), bread: cubist (Andree, 2021), bulgur: two-stage cubist (Andree and Pape, 2023)
+ 
+
+Information on the model used for Liberia (see working paper for more information)
+Components: Cassava (Fresh) (50 KG, Index Weight = 0.02), Cowpeas (1 KG, Index Weight = 1), Oil (Palm) (1 Gallon, Index Weight = 0.26), Rice (Imported) (50 KG, Index Weight = 0.02)
+Currency: LRD
+Number of markets used: 24
+Number of markets covered: 24
+Number of observations (other): fuel_petrol_gasoline: 1437
+R squared individual other items: fuel_petrol_gasoline: 0.93
+Index confidence score: 0.95
+Imputation model: cassava: two-stage cubist (Andree and Pape, 2023), cowpeas: two-stage cubist (Andree and Pape, 2023), oil: two-stage cubist (Andree and Pape, 2023), rice: two-stage cubist (Andree and Pape, 2023), cassava: two-stage cubist (Andree and Pape, 2023)
+ 
+
+Information on the model used for Mali (see working paper for more information)
+Components: Beans (Niebe) (1 KG, Index Weight = 1), Groundnuts (Shelled) (1 KG, Index Weight = 1), Maize (1 KG, Index Weight = 1), Millet (1 KG, Index Weight = 1), Rice (Local) (1 KG, Index Weight = 1), Sorghum (1 KG, Index Weight = 1)
+Currency: XOF
+Number of markets used: 127
+Number of markets covered: 127
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.88
+Imputation model: beans: two-stage cubist (Andree and Pape, 2023), groundnuts: two-stage cubist (Andree and Pape, 2023), maize: cubist (Andree, 2021), millet: cubist (Andree, 2021), rice: cubist (Andree, 2021), sorghum: cubist (Andree, 2021)
+ 
+
+Information on the model used for Myanmar (see working paper for more information)
+Components: Oil (Palm) (1 L, Index Weight = 1), Pulses (1 KG, Index Weight = 1), Rice (Low Quality) (1 KG, Index Weight = 1), Salt (1 KG, Index Weight = 1)
+Currency: MMK
+Number of markets used: 230
+Number of markets covered: 230
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.92
+Imputation model: oil: cubist (Andree, 2021), pulses: cubist (Andree, 2021), rice: cubist (Andree, 2021), salt: cubist (Andree, 2021)
+ 
+
+Information on the model used for Mozambique (see working paper for more information)
+Components: Cowpeas (1 KG, Index Weight = 1), Groundnuts (Small, Shelled) (1 KG, Index Weight = 1), Maize (White) (1 KG, Index Weight = 1), Maize Meal (White, First Grade) (1 KG, Index Weight = 1), Oil (Vegetable, Local) (1 L, Index Weight = 1), Rice (Imported) (1 KG, Index Weight = 1), Sugar (Brown, Local) (1 KG, Index Weight = 1), Wheat Flour (Local) (1 KG, Index Weight = 1)
+Currency: MZN
+Number of markets used: 99
+Number of markets covered: 99
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.89
+Imputation model: cowpeas: two-stage cubist (Andree and Pape, 2023), groundnuts: two-stage cubist (Andree and Pape, 2023), maize: cubist (Andree, 2021), maize_meal: two-stage cubist (Andree and Pape, 2023), oil: two-stage cubist (Andree and Pape, 2023), rice: cubist (Andree, 2021), sugar: cubist (Andree, 2021), wheat_flour: two-stage cubist (Andree and Pape, 2023)
+ 
+
+Information on the model used for Niger (see working paper for more information)
+Components: Millet (1 KG, Index Weight = 1), Rice (Imported) (1 KG, Index Weight = 1), Sorghum (1 KG, Index Weight = 1)
+Currency: XOF
+Number of markets used: 79
+Number of markets covered: 79
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.89
+Imputation model: millet: cubist (Andree, 2021), rice: cubist (Andree, 2021), sorghum: cubist (Andree, 2021)
+ 
+
+Information on the model used for Nigeria (see working paper for more information)
+Components: Bread (1 Unit, Index Weight = 1), Cowpeas (White) (100 KG, Index Weight = 0.01), Gari (White) (100 KG, Index Weight = 0.01), Groundnuts (Shelled) (100 KG, Index Weight = 0.01), Maize (White) (100 KG, Index Weight = 0.01), Millet (100 KG, Index Weight = 0.01), Sorghum (White) (100 KG, Index Weight = 0.01)
+Currency: NGN
+Number of markets used: 51
+Number of markets covered: 51
+Number of observations (other): fuel_diesel: 1365, fuel_petrol_gasoline: 1339
+R squared individual other items: fuel_diesel: 0.98, fuel_petrol_gasoline: 0.99
+Index confidence score: 0.97
+Imputation model: bread: two-stage cubist (Andree and Pape, 2023), cowpeas: two-stage cubist (Andree and Pape, 2023), gari: two-stage cubist (Andree and Pape, 2023), groundnuts: two-stage cubist (Andree and Pape, 2023), maize: two-stage cubist (Andree and Pape, 2023), millet: two-stage cubist (Andree and Pape, 2023), sorghum: cubist (Andree, 2021), bread: two-stage cubist (Andree and Pape, 2023), cowpeas: cubist (Andree, 2021)
+ 
+
+Information on the model used for Sudan (see working paper for more information)
+Components: Millet (3.5 KG, Index Weight = 0.29), Sorghum (3 KG, Index Weight = 0.33), Wheat (90 KG, Index Weight = 0.01)
+Currency: SDG
+Number of markets used: 18
+Number of markets covered: 18
+Number of observations (other): : 
+R squared individual other items: : 
+Index confidence score: 0.92
+Imputation model: millet: cubist (Andree, 2021), sorghum: cubist (Andree, 2021), sorghum_food_aid: cubist (Andree, 2021), wheat: two-stage cubist (Andree and Pape, 2023)
+ 
+
+Information on the model used for Somalia (see working paper for more information)
+Components: Maize (White) (1 KG, Index Weight = 1), Milk (Camel) (1 L, Index Weight = 1), Oil (Vegetable, Imported) (1 L, Index Weight = 1), Rice (Imported) (1 KG, Index Weight = 1), Sorghum (Red) (1 KG, Index Weight = 1)
+Currency: SOS
+Number of markets used: 44
+Number of markets covered: 44
+Number of observations (other): exchange_rate_wfp: 1515, fuel_diesel: 957
+R squared individual other items: exchange_rate_wfp: 0.96, fuel_diesel: 0.89
+Index confidence score: 0.89
+Imputation model: maize: cubist (Andree, 2021), milk: two-stage cubist (Andree and Pape, 2023), oil: two-stage cubist (Andree and Pape, 2023), rice: two-stage cubist (Andree and Pape, 2023), sorghum: two-stage cubist (Andree and Pape, 2023), maize: cubist (Andree, 2021), milk: cubist (Andree, 2021)
+ 
+
+Information on the model used for South Sudan (see working paper for more information)
+Components: Beans (Red) (1 KG, Index Weight = 1), Cassava (Dry) (3.5 KG, Index Weight = 0.29), Groundnuts (Shelled) (1 KG, Index Weight = 1), Maize (White) (3.5 KG, Index Weight = 0.29), Millet (White) (3.5 KG, Index Weight = 0.29), Oil (Vegetable) (1 L, Index Weight = 1), Sesame (3.5 KG, Index Weight = 0.29), Sorghum (White, Imported) (3.5 KG, Index Weight = 0.29), Wheat Flour (1 KG, Index Weight = 1)
+Currency: SSP
+Number of markets used: 29
+Number of markets covered: 29
+Number of observations (other): fuel_diesel: 1105, fuel_petrol_gasoline: 1143
+R squared individual other items: fuel_diesel: 0.9, fuel_petrol_gasoline: 0.89
+Index confidence score: 0.89
+Imputation model: beans: cubist (Andree, 2021), cassava: two-stage cubist (Andree and Pape, 2023), groundnuts: cubist (Andree, 2021), maize: cubist (Andree, 2021), millet: cubist (Andree, 2021), oil: cubist (Andree, 2021), sesame: two-stage cubist (Andree and Pape, 2023), sorghum: two-stage cubist (Andree and Pape, 2023), wheat_flour: cubist (Andree, 2021), beans: cubist (Andree, 2021), cassava: cubist (Andree, 2021)
+ 
+
+Information on the model used for Syrian Arab Republic (see working paper for more information)
+Components: Apples (1 KG, Index Weight = 1), Bananas (1 KG, Index Weight = 1), Beans (White) (1 KG, Index Weight = 1), Bread (Bakery) (1.1 KG, Index Weight = 0.91), Bulgur (1 KG, Index Weight = 1), Carrots (1 KG, Index Weight = 1), Cheese (1 KG, Index Weight = 1), Chickpeas (1 KG, Index Weight = 1), Dates (1 KG, Index Weight = 1), Eggplants (1 KG, Index Weight = 1), Eggs (30 pcs, Index Weight = 0.33), Fish (Tuna, Canned) (160 G, Index Weight = 6.25), Lentils (1 KG, Index Weight = 1), Meat (Beef, Minced) (1 KG, Index Weight = 1), Meat (Chicken, Plucked) (1 KG, Index Weight = 1), Oil (1 L, Index Weight = 1), Parsley (1 Packet, Index Weight = 2), Potatoes (1 KG, Index Weight = 1), Rice (1 KG, Index Weight = 1), Salt (Iodised) (1 KG, Index Weight = 1), Sugar (1 KG, Index Weight = 1), Tomatoes (1 KG, Index Weight = 1), Wheat Flour (1 KG, Index Weight = 1), Yogurt (1 KG, Index Weight = 1)
+Currency: SYP
+Number of markets used: 97
+Number of markets covered: 97
+Number of observations (other): exchange_rate_wfp: 3877, fuel_diesel: 5010, fuel_gas: 4961, livestock_sheep_two_year_old_male: 4702, wage_non_qualified_labour: 4762
+R squared individual other items: exchange_rate_wfp: 0.98, fuel_diesel: 0.97, fuel_gas: 0.97, livestock_sheep_two_year_old_male: 0.99, wage_non_qualified_labour: 0.96
+Index confidence score: 0.95
+Imputation model: apples: two-stage cubist (Andree and Pape, 2023), bananas: two-stage cubist (Andree and Pape, 2023), beans: cubist (Andree, 2021), bread: cubist (Andree, 2021), bulgur: two-stage cubist (Andree and Pape, 2023), carrots: two-stage cubist (Andree and Pape, 2023), cheese: two-stage cubist (Andree and Pape, 2023), chickpeas: two-stage cubist (Andree and Pape, 2023), dates: two-stage cubist (Andree and Pape, 2023), eggplants: two-stage cubist (Andree and Pape, 2023), eggs: two-stage cubist (Andree and Pape, 2023), fish_tuna_canned: two-stage cubist (Andree and Pape, 2023), lentils: two-stage cubist (Andree and Pape, 2023), meat_beef_minced: cubist (Andree, 2021), meat_chicken_plucked: cubist (Andree, 2021), oil: cubist (Andree, 2021), parsley: cubist (Andree, 2021), potatoes: two-stage cubist (Andree and Pape, 2023), rice: two-stage cubist (Andree and Pape, 2023), salt: cubist (Andree, 2021), sugar: two-stage cubist (Andree and Pape, 2023), tomatoes: two-stage cubist (Andree and Pape, 2023), wheat_flour: cubist (Andree, 2021), yogurt: two-stage cubist (Andree and Pape, 2023), apples: cubist (Andree, 2021), bananas: cubist (Andree, 2021), beans: cubist (Andree, 2021), bread: cubist (Andree, 2021), bulgur: two-stage cubist (Andree and Pape, 2023)
+ 
+
+Information on the model used for Chad (see working paper for more information)
+Components: Maize (White) (1 KG, Index Weight = 1), Millet (1 KG, Index Weight = 1), Rice (Imported) (1 KG, Index Weight = 1), Sorghum (Red) (1 KG, Index Weight = 1)
+Currency: XAF
+Number of markets used: 62
+Number of markets covered: 62
+Number of observations (other): livestocksheep_castrated_male: 2644
+R squared individual other items: livestocksheep_castrated_male: 0.96
+Index confidence score: 0.92
+Imputation model: maize: two-stage cubist (Andree and Pape, 2023), millet: two-stage cubist (Andree and Pape, 2023), rice: cubist (Andree, 2021), sorghum: two-stage cubist (Andree and Pape, 2023), maize: cubist (Andree, 2021)
+ 
+
+Information on the model used for Yemen, Rep. (see working paper for more information)
+Components: Beans (Kidney Red) (1 KG, Index Weight = 1), Eggs (1 Unit, Index Weight = 12), Lentils (1 KG, Index Weight = 1), Oil (Vegetable) (1 L, Index Weight = 1), Onions (1 KG, Index Weight = 1), Peas (Yellow, Split) (1 KG, Index Weight = 1), Potatoes (1 KG, Index Weight = 1), Rice (Imported) (1 KG, Index Weight = 1), Salt (1 KG, Index Weight = 1), Sugar (1 KG, Index Weight = 1), Tomatoes (1 KG, Index Weight = 1), Wheat (1 KG, Index Weight = 1), Wheat Flour (1 KG, Index Weight = 1)
+Currency: YER
+Number of markets used: 24
+Number of markets covered: 24
+Number of observations (other): fuel_diesel: 2169, fuel_gas: 1896, fuel_petrol_gasoline: 2156, livestock_sheep_two_year_old_male: 1926, milling_cost_wheat: 1802, wage_non_qualified_labour: 1937, wage_qualified_labour: 1877
+R squared individual other items: fuel_diesel: 0.9, fuel_gas: 0.91, fuel_petrol_gasoline: 0.89, livestock_sheep_two_year_old_male: 0.97, milling_cost_wheat: 0.96, wage_non_qualified_labour: 0.97, wage_qualified_labour: 0.97
+Index confidence score: 0.95
+Imputation model: beans: cubist (Andree, 2021), eggs: cubist (Andree, 2021), lentils: cubist (Andree, 2021), oil: two-stage cubist (Andree and Pape, 2023), onions: cubist (Andree, 2021), peas: cubist (Andree, 2021), potatoes: two-stage cubist (Andree and Pape, 2023), rice: two-stage cubist (Andree and Pape, 2023), salt: cubist (Andree, 2021), sugar: cubist (Andree, 2021), tomatoes: cubist (Andree, 2021), wheat: cubist (Andree, 2021), wheat_flour: cubist (Andree, 2021), beans: cubist (Andree, 2021), eggs: cubist (Andree, 2021), lentils: cubist (Andree, 2021), oil: two-stage cubist (Andree and Pape, 2023), onions: two-stage cubist (Andree and Pape, 2023), peas: cubist (Andree, 2021), potatoes: cubist (Andree, 2021)
+ 
+
+]]></notes>
+    <anlyInfo>
+      <respRate><![CDATA[]]></respRate>
+      <EstSmpErr><![CDATA[]]></EstSmpErr>
+      <dataAppr><![CDATA[]]></dataAppr>
+    </anlyInfo>
+    <stdyClas><![CDATA[]]></stdyClas>
+  </method>
+  <dataAccs>
+    <setAvail>
+      <accsPlac URI="https://microdatalib.worldbank.org">World Bank Microdata Library, FCV Collection</accsPlac>
+      <origArch/>
+      <avlStatus/>
+      <collSize/>
+      <complete/>
+      <fileQnty/>
+      <notes><![CDATA[]]></notes>
+    </setAvail>
+    <useStmt>
+      <restrctn>The estimates presented in this dataset are all based on publicly-available data from the World Food Programme.
+          The dataset of price estimates is published as open data.</restrctn>
+      <contact affiliation="World Bank, Development Data Group" URI="https://datahelpdesk.worldbank.org/" email="">Data Help Desk</contact>
+      <citReq><![CDATA[]]></citReq>
+      <deposReq><![CDATA[]]></deposReq>
+      <conditions><![CDATA[]]></conditions>
+      <disclaimer><![CDATA[The RTFX data and metadata provided are &quot;as is&quot; and &quot;as available,&quot; and every effort is made to ensure their timeliness, accuracy, and completeness. When errors are discovered, they are corrected as appropriate and feasible. For details on the terms and conditions for usage of the RTFX database, please refer to the license details.]]></disclaimer>
+    </useStmt>
+    <notes><![CDATA[]]></notes>
+  </dataAccs>
+  <notes><![CDATA[]]></notes>
+</stdyDscr>
+<fileDscr ID="WLD_2023_RTFX_MKT">
+  <fileTxt>
+    <fileName>WLD_RTFX_mkt_2024-01-22.csv</fileName>
+    <fileCont>Monthly price estimates at market/commodity level</fileCont>
+    <dimensns>
+      <caseQnty>285887</caseQnty>
+      <varQnty>47</varQnty>
+    </dimensns>
+    <dataChck></dataChck>
+    <dataMsng></dataMsng>
+    <verStmt>
+      <version>2024/01/22</version>
+    </verStmt>
+  </fileTxt>
+  <notes></notes>
+</fileDscr>
+<dataDscr>
+<var ID="V001" name="ISO3" files="WLD_2023_RTFX_MKT">
+  <labl>Country code</labl>
+  <sumStat type="Number of valid values">285887</sumStat>
+  <txt>ISO3C codes, also known as ISO 3166-1 alpha-3 codes, are three-letter country or territory codes that are part of the ISO 3166 international standard. These codes are used to uniquely represent and identify countries and dependent territories in a standardized manner. Each ISO3C code corresponds to a specific country or territory and is often used in various applications, such as international trade, banking, internet domain names, and statistical analysis, to simplify and standardize country and territory references.</txt>
+</var>
+<var ID="V002" name="country" files="WLD_2023_RTFX_MKT">
+  <labl>Country</labl>
+  <sumStat type="Number of valid values">285887</sumStat>
+  <notes>Country names follow their appearance in the World Bank World Development Indicators.</notes>
+</var>
+<var ID="V003" name="adm1_name" files="WLD_2023_RTFX_MKT">
+  <labl>Area name (admin. level 1)</labl>
+  <sumStat type="Number of valid values">285887</sumStat>
+  <notes>Administrative names follow their appearance in the underlying data bases from the World Food Program, FAO and HDX and may be further simplified for better machine readability. As such, these names may differ from official names.</notes>
+</var>
+<var ID="V004" name="adm2_name" files="WLD_2023_RTFX_MKT">
+  <labl>Area name (admin. level 2)</labl>
+  <sumStat type="Number of valid values">285887</sumStat>
+  <notes>Administrative names follow their appearance in the underlying data bases from the World Food Program, FAO and HDX and may be further simplified for better machine readability. As such, these names may differ from official names.</notes>
+</var>
+<var ID="V005" name="mkt_name" files="WLD_2023_RTFX_MKT">
+  <labl>Market name</labl>
+  <sumStat type="Number of valid values">285887</sumStat>
+  <notes>The mkt_name variable represents the name of the market associated with each price data point in the dataset. This field provides a clear, textual identifier for each market location, offering a more intuitive and user-friendly way to reference and distinguish between different markets. The market name is crucial for qualitative analysis and for users familiar with regional market names, facilitating easy identification and comparison of market-specific trends and patterns. Market names follow their appearance in the underlying data bases from the World Food Program, FAO and HDX and may be further simplified for better machine readability. As such, these names may differ from official names. When analyzing market price data, geo_id helps in correlating price information with specific, named market locations, enhancing the contextual understanding of the data. Note that market names may change over time, market names may be shared between multiple geographic locations, and that multiple markets may share similar coordinates, while the geo_id is unique for each location.</notes>
+</var>
+<var ID="V006" name="lat" files="WLD_2023_RTFX_MKT">
+  <labl>Latitude</labl>
+  <sumStat type="Number of valid values">281014</sumStat>
+  <notes>Geographic positioning of the market location at which price data is tracked, expressed as a geographic coordinate that measure the east-west positioning on Earth relative to the Prime Meridian in Greenwich, England. Use the geo_id field to obtain a better understanding of unique market locations. Note that market names may change over time, market names may be shared between multiple geographic locations, and that multiple markets may share similar coordinates.</notes>
+</var>
+<var ID="V007" name="lon" files="WLD_2023_RTFX_MKT">
+  <labl>Longitude</labl>
+  <sumStat type="Number of valid values">281014</sumStat>
+  <notes>Geographic positioning of the market location at which price data is tracked, expressed as a geographic coordinate that measure the north-south positioning on Earth relative to the equator. Use the geo_id field to obtain a better understanding of unique market locations. Note that market names may change over time, market names may be shared between multiple geographic locations, and that multiple markets may share similar coordinates.</notes>
+</var>
+<var ID="V008" name="geo_id" files="WLD_2023_RTFX_MKT">
+  <labl>Market location identifier</labl>
+  <sumStat type="Number of valid values">285887</sumStat>
+  <notes>The geo_id variable serves as a unique identifier for each market location in the RTP datasets, derived from geographic coordinates. This identifier is essential for accurately linking market price data to specific geographical locations. It ensures precise tracking and comparison of prices across different areas and is particularly useful for spatial analysis and mapping trends geographically. The uniqueness of each geo_id aids in the clear distinction and aggregation of data by location, making it a key element in any geographical or location-based analysis of market prices. The geo_id is shared across Real Time Food Prices (RTFP), Real Time Energy Prices (RTEP) and Real Time Exchange Rates (RTFP) that share the same timestamp (RTP data are generated weekly, they share the same timestamp when they are in the same week). The geo_id may be used to link data sets from different time periods, but caution is recommended. Use also the mkt_name field and Longitude and Latitude to obtain a better understanding of the market location, while noting that market names may change over time, market names may be shared between multiple locations, or multiple markets may share similar coordinates.</notes>
+</var>
+<var ID="V009" name="DATES" files="WLD_2023_RTFX_MKT">
+  <labl>Date in yyyy-mm-dd format</labl>
+  <sumStat type="Number of valid values">285887</sumStat>
+  <notes>For comparing historical data, forecasting, or daily analysis, price_date provides a temporal reference. The field corresponds to the dates of each market price data point, formatted as yyyy-mm-dd. It denotes when prices were recorded or the time period for which price data are predicted, enabling chronological analysis and trend tracking of completed market and commodity price series.</notes>
+</var>
+<var ID="V010" name="year" files="WLD_2023_RTFX_MKT">
+  <labl>Year</labl>
+  <sumStat type="Number of valid values">285887</sumStat>
+  <notes>The year variable represents the year associated with each market price data point, provided in numerical format (e.g., 2023). This field is allows segmenting and analyzing the price data on an annual basis.</notes>
+</var>
+<var ID="V011" name="month" files="WLD_2023_RTFX_MKT">
+  <labl>Month</labl>
+  <sumStat type="Number of valid values">285887</sumStat>
+  <notes>The month variable indicates the month number (1-12) corresponding to each market price data point, presented in a numerical format. This field facilitates more granular temporal insights and may be used to calculate seasonal adjustments to inflation estimates by the user.</notes>
+</var>
+<var ID="V012" name="currency" files="WLD_2023_RTFX_MKT">
+  <labl>Currency</labl>
+  <sumStat type="Number of valid values">285887</sumStat>
+  <notes>The currency variable specifies the currency unit in which each market price data point is denominated. This field is essential for ensuring accurate financial interpretation and comparison of market prices across different regions or countries. Note that all the data is in Local Currency Unit (LCU). In countries with multiple competing currencies, the currency with the highest response rate in the underlying price survey data is used. Note that for both Real Time Food Prices (RTFP) and Real Time Energy Prices (RTEP) the USD/LCU variable in Real Time Exchange Rates (RTFP) can be used to dollarize the country data using area-specific estimates of prevailing unofficial retail exchange rates.</notes>
+</var>
+<var ID="V013" name="exchange_rate_unofficial" files="WLD_2023_RTFX_MKT">
+  <labl>Exchange rate unofficial</labl>
+  <sumStat type="Number of valid values">240631</sumStat>
+</var>
+<var ID="V014" name="milling_cost_wheat" files="WLD_2023_RTFX_MKT">
+  <labl>Milling cost wheat</labl>
+  <sumStat type="Number of valid values">1335</sumStat>
+</var>
+<var ID="V015" name="wage_non_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Wage non qualified labour</labl>
+  <sumStat type="Number of valid values">5597</sumStat>
+</var>
+<var ID="V016" name="wage_non_qualified_labour_non_agricultural" files="WLD_2023_RTFX_MKT">
+  <labl>Wage non qualified labour non agricultural</labl>
+  <sumStat type="Number of valid values">2143</sumStat>
+</var>
+<var ID="V017" name="wage_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Wage qualified labour</labl>
+  <sumStat type="Number of valid values">3513</sumStat>
+</var>
+<var ID="V018" name="o_exchange_rate_unofficial" files="WLD_2023_RTFX_MKT">
+  <labl>Open estimate - Exchange rate unofficial</labl>
+  <sumStat type="Number of valid values">282161</sumStat>
+  <notes>o_exchange_rate_unofficial indicates the monthly opening price estimate for the exchange_rate_unofficial. It represents the initial market price at the start of each month, crucial for analyzing the opening market sentiment and baseline valuation. In financial analysis, especially in OHLC (Open, High, Low, Close) objects, the opening price is key to understanding the initial market conditions. Open price estimates are estimated as conditional means using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. These data points are instrumental in plotting the price data in candlestick charts, which are pivotal for visual market analysis and identifying potential price trends, intra-month price volatility, or observe trend reversals that are significant when contrasted to natural monthly price spreads.</notes>
+</var>
+<var ID="V019" name="h_exchange_rate_unofficial" files="WLD_2023_RTFX_MKT">
+  <labl>High estimate - Exchange rate unofficial</labl>
+  <sumStat type="Number of valid values">282161</sumStat>
+  <notes>h_exchange_rate_unofficial denotes the highest price achieved by the exchange_rate_unofficial within a month. This data point captures market peaks, reflecting the maximum demand or valuation during the period. High price estimates are estimated as the expected value of the upper half of the price distribution based on conditional variance estimated using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. These data points are instrumental in plotting the price data in candlestick charts, which are pivotal for visual market analysis and identifying potential price trends, intra-month price volatility, or observe trend reversals that are significant when contrasted to natural monthly price spreads. In candlestick charting, the high price is indicated by the upper shadow or wick, marking the top end of the price range. Understanding the highest price point helps analyze the monthly price spread and market volatility.</notes>
+</var>
+<var ID="V020" name="l_exchange_rate_unofficial" files="WLD_2023_RTFX_MKT">
+  <labl>Low estimate - Exchange rate unofficial</labl>
+  <sumStat type="Number of valid values">282161</sumStat>
+  <notes>l_exchange_rate_unofficial represents the lowest price point for the exchange_rate_unofficial in the given month. This variable is essential for understanding market dips, buyer interest at lower prices, and the floor value of the commodity. Low price estimates are estimated as the expected value of the lower half of the price distribution based on conditional variance estimated using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. In candlestick charting, the low price forms the lower end of the candle or wick, showcasing the lowest market reach. Analyzing the low price is integral to understanding the full monthly price range and assessing market stability or distress.</notes>
+</var>
+<var ID="V021" name="c_exchange_rate_unofficial" files="WLD_2023_RTFX_MKT">
+  <labl>Close estimate - Exchange rate unofficial</labl>
+  <sumStat type="Number of valid values">282161</sumStat>
+  <notes>c_exchange_rate_unofficial is the closing price estimate for the exchange_rate_unofficial at the end of each month. This figure indicates the final market price as recorded in the underlying surveys or estimated contemporaneously based on the other recorded price data, reflecting the closing market sentiment and valuation after a month's trading activity. In candlestick charts, the closing price helps form the main body of the candle, indicating the final standing of the market. It is vital for evaluating the closing market conditions, final demand, and forming comparative analysis with the opening price to understand market dynamics over the month.</notes>
+</var>
+<var ID="V022" name="inflation_exchange_rate_unofficial" files="WLD_2023_RTFX_MKT">
+  <labl>Inflation - Exchange rate unofficial</labl>
+  <sumStat type="Number of valid values">264749</sumStat>
+  <notes>inflation_exchange_rate_unofficial provides the 12-month inflation rate, or price change rate, for exchange_rate_unofficial. This metric is calculated by comparing the current price against the price from 12 months prior, giving an annualized percentage change. Inflation rates are crucial economic indicators, reflecting the purchasing power and cost of living changes. For a more comprehensive understanding of overall inflation, analyzing a basket of food items rather than single commodities is recommended, as it offers a broader perspective of general price trends. This data is instrumental in economic planning, policy making, and understanding the macroeconomic environment.</notes>
+</var>
+<var ID="V023" name="trust_exchange_rate_unofficial" files="WLD_2023_RTFX_MKT">
+  <labl>Trust - Exchange rate unofficial</labl>
+  <sumStat type="Number of valid values">50851</sumStat>
+  <notes>trust_exchange_rate_unofficial offers a trust score, ranging from 1-10, reflecting the reliability of the inflation calculation for exchange_rate_unofficial. These scores are specific to each market, time period, and commodity, considering the data availability and accuracy for the preceding 12 months. Higher scores indicate greater confidence and robustness in the inflation figures, based on the quality and quantity of data used and the cross-validated accuracy of imputed data. This score is key for users to assess the credibility and dependability of the inflation data, aiding in more informed economic and financial analysis. A score of 10 corresponds to an entry for which up to 12 months of preceding data has been fully observed. Values below 6 highlight observations generated with extremely low confidence.</notes>
+</var>
+<var ID="V024" name="o_milling_cost_wheat" files="WLD_2023_RTFX_MKT">
+  <labl>Open estimate - Milling cost wheat</labl>
+  <sumStat type="Number of valid values">4525</sumStat>
+  <notes>o_milling_cost_wheat indicates the monthly opening price estimate for the milling_cost_wheat. It represents the initial market price at the start of each month, crucial for analyzing the opening market sentiment and baseline valuation. In financial analysis, especially in OHLC (Open, High, Low, Close) objects, the opening price is key to understanding the initial market conditions. Open price estimates are estimated as conditional means using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. These data points are instrumental in plotting the price data in candlestick charts, which are pivotal for visual market analysis and identifying potential price trends, intra-month price volatility, or observe trend reversals that are significant when contrasted to natural monthly price spreads.</notes>
+</var>
+<var ID="V025" name="h_milling_cost_wheat" files="WLD_2023_RTFX_MKT">
+  <labl>High estimate - Milling cost wheat</labl>
+  <sumStat type="Number of valid values">4525</sumStat>
+  <notes>h_milling_cost_wheat denotes the highest price achieved by the milling_cost_wheat within a month. This data point captures market peaks, reflecting the maximum demand or valuation during the period. High price estimates are estimated as the expected value of the upper half of the price distribution based on conditional variance estimated using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. These data points are instrumental in plotting the price data in candlestick charts, which are pivotal for visual market analysis and identifying potential price trends, intra-month price volatility, or observe trend reversals that are significant when contrasted to natural monthly price spreads. In candlestick charting, the high price is indicated by the upper shadow or wick, marking the top end of the price range. Understanding the highest price point helps analyze the monthly price spread and market volatility.</notes>
+</var>
+<var ID="V026" name="l_milling_cost_wheat" files="WLD_2023_RTFX_MKT">
+  <labl>Low estimate - Milling cost wheat</labl>
+  <sumStat type="Number of valid values">4525</sumStat>
+  <notes>l_milling_cost_wheat represents the lowest price point for the milling_cost_wheat in the given month. This variable is essential for understanding market dips, buyer interest at lower prices, and the floor value of the commodity. Low price estimates are estimated as the expected value of the lower half of the price distribution based on conditional variance estimated using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. In candlestick charting, the low price forms the lower end of the candle or wick, showcasing the lowest market reach. Analyzing the low price is integral to understanding the full monthly price range and assessing market stability or distress.</notes>
+</var>
+<var ID="V027" name="c_milling_cost_wheat" files="WLD_2023_RTFX_MKT">
+  <labl>Close estimate - Milling cost wheat</labl>
+  <sumStat type="Number of valid values">4525</sumStat>
+  <notes>c_milling_cost_wheat is the closing price estimate for the milling_cost_wheat at the end of each month. This figure indicates the final market price as recorded in the underlying surveys or estimated contemporaneously based on the other recorded price data, reflecting the closing market sentiment and valuation after a month's trading activity. In candlestick charts, the closing price helps form the main body of the candle, indicating the final standing of the market. It is vital for evaluating the closing market conditions, final demand, and forming comparative analysis with the opening price to understand market dynamics over the month.</notes>
+</var>
+<var ID="V028" name="inflation_milling_cost_wheat" files="WLD_2023_RTFX_MKT">
+  <labl>Inflation - Milling cost wheat</labl>
+  <sumStat type="Number of valid values">4225</sumStat>
+  <notes>inflation_milling_cost_wheat provides the 12-month inflation rate, or price change rate, for milling_cost_wheat. This metric is calculated by comparing the current price against the price from 12 months prior, giving an annualized percentage change. Inflation rates are crucial economic indicators, reflecting the purchasing power and cost of living changes. For a more comprehensive understanding of overall inflation, analyzing a basket of food items rather than single commodities is recommended, as it offers a broader perspective of general price trends. This data is instrumental in economic planning, policy making, and understanding the macroeconomic environment.</notes>
+</var>
+<var ID="V029" name="trust_milling_cost_wheat" files="WLD_2023_RTFX_MKT">
+  <labl>Trust - Milling cost wheat</labl>
+  <sumStat type="Number of valid values">4525</sumStat>
+  <notes>trust_milling_cost_wheat offers a trust score, ranging from 1-10, reflecting the reliability of the inflation calculation for milling_cost_wheat. These scores are specific to each market, time period, and commodity, considering the data availability and accuracy for the preceding 12 months. Higher scores indicate greater confidence and robustness in the inflation figures, based on the quality and quantity of data used and the cross-validated accuracy of imputed data. This score is key for users to assess the credibility and dependability of the inflation data, aiding in more informed economic and financial analysis. A score of 10 corresponds to an entry for which up to 12 months of preceding data has been fully observed. Values below 6 highlight observations generated with extremely low confidence.</notes>
+</var>
+<var ID="V030" name="o_wage_non_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Open estimate - Wage non qualified labour</labl>
+  <sumStat type="Number of valid values">22811</sumStat>
+  <notes>o_wage_non_qualified_labour indicates the monthly opening price estimate for the wage_non_qualified_labour. It represents the initial market price at the start of each month, crucial for analyzing the opening market sentiment and baseline valuation. In financial analysis, especially in OHLC (Open, High, Low, Close) objects, the opening price is key to understanding the initial market conditions. Open price estimates are estimated as conditional means using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. These data points are instrumental in plotting the price data in candlestick charts, which are pivotal for visual market analysis and identifying potential price trends, intra-month price volatility, or observe trend reversals that are significant when contrasted to natural monthly price spreads.</notes>
+</var>
+<var ID="V031" name="h_wage_non_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>High estimate - Wage non qualified labour</labl>
+  <sumStat type="Number of valid values">22811</sumStat>
+  <notes>h_wage_non_qualified_labour denotes the highest price achieved by the wage_non_qualified_labour within a month. This data point captures market peaks, reflecting the maximum demand or valuation during the period. High price estimates are estimated as the expected value of the upper half of the price distribution based on conditional variance estimated using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. These data points are instrumental in plotting the price data in candlestick charts, which are pivotal for visual market analysis and identifying potential price trends, intra-month price volatility, or observe trend reversals that are significant when contrasted to natural monthly price spreads. In candlestick charting, the high price is indicated by the upper shadow or wick, marking the top end of the price range. Understanding the highest price point helps analyze the monthly price spread and market volatility.</notes>
+</var>
+<var ID="V032" name="l_wage_non_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Low estimate - Wage non qualified labour</labl>
+  <sumStat type="Number of valid values">22811</sumStat>
+  <notes>l_wage_non_qualified_labour represents the lowest price point for the wage_non_qualified_labour in the given month. This variable is essential for understanding market dips, buyer interest at lower prices, and the floor value of the commodity. Low price estimates are estimated as the expected value of the lower half of the price distribution based on conditional variance estimated using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. In candlestick charting, the low price forms the lower end of the candle or wick, showcasing the lowest market reach. Analyzing the low price is integral to understanding the full monthly price range and assessing market stability or distress.</notes>
+</var>
+<var ID="V033" name="c_wage_non_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Close estimate - Wage non qualified labour</labl>
+  <sumStat type="Number of valid values">22811</sumStat>
+  <notes>c_wage_non_qualified_labour is the closing price estimate for the wage_non_qualified_labour at the end of each month. This figure indicates the final market price as recorded in the underlying surveys or estimated contemporaneously based on the other recorded price data, reflecting the closing market sentiment and valuation after a month's trading activity. In candlestick charts, the closing price helps form the main body of the candle, indicating the final standing of the market. It is vital for evaluating the closing market conditions, final demand, and forming comparative analysis with the opening price to understand market dynamics over the month.</notes>
+</var>
+<var ID="V034" name="inflation_wage_non_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Inflation - Wage non qualified labour</labl>
+  <sumStat type="Number of valid values">21095</sumStat>
+  <notes>inflation_wage_non_qualified_labour provides the 12-month inflation rate, or price change rate, for wage_non_qualified_labour. This metric is calculated by comparing the current price against the price from 12 months prior, giving an annualized percentage change. Inflation rates are crucial economic indicators, reflecting the purchasing power and cost of living changes. For a more comprehensive understanding of overall inflation, analyzing a basket of food items rather than single commodities is recommended, as it offers a broader perspective of general price trends. This data is instrumental in economic planning, policy making, and understanding the macroeconomic environment.</notes>
+</var>
+<var ID="V035" name="trust_wage_non_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Trust - Wage non qualified labour</labl>
+  <sumStat type="Number of valid values">22811</sumStat>
+  <notes>trust_wage_non_qualified_labour offers a trust score, ranging from 1-10, reflecting the reliability of the inflation calculation for wage_non_qualified_labour. These scores are specific to each market, time period, and commodity, considering the data availability and accuracy for the preceding 12 months. Higher scores indicate greater confidence and robustness in the inflation figures, based on the quality and quantity of data used and the cross-validated accuracy of imputed data. This score is key for users to assess the credibility and dependability of the inflation data, aiding in more informed economic and financial analysis. A score of 10 corresponds to an entry for which up to 12 months of preceding data has been fully observed. Values below 6 highlight observations generated with extremely low confidence.</notes>
+</var>
+<var ID="V036" name="o_wage_non_qualified_labour_non_agricultural" files="WLD_2023_RTFX_MKT">
+  <labl>Open estimate - Wage non qualified labour non agricultural</labl>
+  <sumStat type="Number of valid values">8405</sumStat>
+  <notes>o_wage_non_qualified_labour_non_agricultural indicates the monthly opening price estimate for the wage_non_qualified_labour_non_agricultural. It represents the initial market price at the start of each month, crucial for analyzing the opening market sentiment and baseline valuation. In financial analysis, especially in OHLC (Open, High, Low, Close) objects, the opening price is key to understanding the initial market conditions. Open price estimates are estimated as conditional means using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. These data points are instrumental in plotting the price data in candlestick charts, which are pivotal for visual market analysis and identifying potential price trends, intra-month price volatility, or observe trend reversals that are significant when contrasted to natural monthly price spreads.</notes>
+</var>
+<var ID="V037" name="h_wage_non_qualified_labour_non_agricultural" files="WLD_2023_RTFX_MKT">
+  <labl>High estimate - Wage non qualified labour non agricultural</labl>
+  <sumStat type="Number of valid values">8405</sumStat>
+  <notes>h_wage_non_qualified_labour_non_agricultural denotes the highest price achieved by the wage_non_qualified_labour_non_agricultural within a month. This data point captures market peaks, reflecting the maximum demand or valuation during the period. High price estimates are estimated as the expected value of the upper half of the price distribution based on conditional variance estimated using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. These data points are instrumental in plotting the price data in candlestick charts, which are pivotal for visual market analysis and identifying potential price trends, intra-month price volatility, or observe trend reversals that are significant when contrasted to natural monthly price spreads. In candlestick charting, the high price is indicated by the upper shadow or wick, marking the top end of the price range. Understanding the highest price point helps analyze the monthly price spread and market volatility.</notes>
+</var>
+<var ID="V038" name="l_wage_non_qualified_labour_non_agricultural" files="WLD_2023_RTFX_MKT">
+  <labl>Low estimate - Wage non qualified labour non agricultural</labl>
+  <sumStat type="Number of valid values">8405</sumStat>
+  <notes>l_wage_non_qualified_labour_non_agricultural represents the lowest price point for the wage_non_qualified_labour_non_agricultural in the given month. This variable is essential for understanding market dips, buyer interest at lower prices, and the floor value of the commodity. Low price estimates are estimated as the expected value of the lower half of the price distribution based on conditional variance estimated using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. In candlestick charting, the low price forms the lower end of the candle or wick, showcasing the lowest market reach. Analyzing the low price is integral to understanding the full monthly price range and assessing market stability or distress.</notes>
+</var>
+<var ID="V039" name="c_wage_non_qualified_labour_non_agricultural" files="WLD_2023_RTFX_MKT">
+  <labl>Close estimate - Wage non qualified labour non agricultural</labl>
+  <sumStat type="Number of valid values">8405</sumStat>
+  <notes>c_wage_non_qualified_labour_non_agricultural is the closing price estimate for the wage_non_qualified_labour_non_agricultural at the end of each month. This figure indicates the final market price as recorded in the underlying surveys or estimated contemporaneously based on the other recorded price data, reflecting the closing market sentiment and valuation after a month's trading activity. In candlestick charts, the closing price helps form the main body of the candle, indicating the final standing of the market. It is vital for evaluating the closing market conditions, final demand, and forming comparative analysis with the opening price to understand market dynamics over the month.</notes>
+</var>
+<var ID="V040" name="inflation_wage_non_qualified_labour_non_agricultural" files="WLD_2023_RTFX_MKT">
+  <labl>Inflation - Wage non qualified labour non agricultural</labl>
+  <sumStat type="Number of valid values">7913</sumStat>
+  <notes>inflation_wage_non_qualified_labour_non_agricultural provides the 12-month inflation rate, or price change rate, for wage_non_qualified_labour_non_agricultural. This metric is calculated by comparing the current price against the price from 12 months prior, giving an annualized percentage change. Inflation rates are crucial economic indicators, reflecting the purchasing power and cost of living changes. For a more comprehensive understanding of overall inflation, analyzing a basket of food items rather than single commodities is recommended, as it offers a broader perspective of general price trends. This data is instrumental in economic planning, policy making, and understanding the macroeconomic environment.</notes>
+</var>
+<var ID="V041" name="trust_wage_non_qualified_labour_non_agricultural" files="WLD_2023_RTFX_MKT">
+  <labl>Trust - Wage non qualified labour non agricultural</labl>
+  <sumStat type="Number of valid values">8405</sumStat>
+  <notes>trust_wage_non_qualified_labour_non_agricultural offers a trust score, ranging from 1-10, reflecting the reliability of the inflation calculation for wage_non_qualified_labour_non_agricultural. These scores are specific to each market, time period, and commodity, considering the data availability and accuracy for the preceding 12 months. Higher scores indicate greater confidence and robustness in the inflation figures, based on the quality and quantity of data used and the cross-validated accuracy of imputed data. This score is key for users to assess the credibility and dependability of the inflation data, aiding in more informed economic and financial analysis. A score of 10 corresponds to an entry for which up to 12 months of preceding data has been fully observed. Values below 6 highlight observations generated with extremely low confidence.</notes>
+</var>
+<var ID="V042" name="o_wage_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Open estimate - Wage qualified labour</labl>
+  <sumStat type="Number of valid values">12930</sumStat>
+  <notes>o_wage_qualified_labour indicates the monthly opening price estimate for the wage_qualified_labour. It represents the initial market price at the start of each month, crucial for analyzing the opening market sentiment and baseline valuation. In financial analysis, especially in OHLC (Open, High, Low, Close) objects, the opening price is key to understanding the initial market conditions. Open price estimates are estimated as conditional means using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. These data points are instrumental in plotting the price data in candlestick charts, which are pivotal for visual market analysis and identifying potential price trends, intra-month price volatility, or observe trend reversals that are significant when contrasted to natural monthly price spreads.</notes>
+</var>
+<var ID="V043" name="h_wage_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>High estimate - Wage qualified labour</labl>
+  <sumStat type="Number of valid values">12930</sumStat>
+  <notes>h_wage_qualified_labour denotes the highest price achieved by the wage_qualified_labour within a month. This data point captures market peaks, reflecting the maximum demand or valuation during the period. High price estimates are estimated as the expected value of the upper half of the price distribution based on conditional variance estimated using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. These data points are instrumental in plotting the price data in candlestick charts, which are pivotal for visual market analysis and identifying potential price trends, intra-month price volatility, or observe trend reversals that are significant when contrasted to natural monthly price spreads. In candlestick charting, the high price is indicated by the upper shadow or wick, marking the top end of the price range. Understanding the highest price point helps analyze the monthly price spread and market volatility.</notes>
+</var>
+<var ID="V044" name="l_wage_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Low estimate - Wage qualified labour</labl>
+  <sumStat type="Number of valid values">12930</sumStat>
+  <notes>l_wage_qualified_labour represents the lowest price point for the wage_qualified_labour in the given month. This variable is essential for understanding market dips, buyer interest at lower prices, and the floor value of the commodity. Low price estimates are estimated as the expected value of the lower half of the price distribution based on conditional variance estimated using a fractionally integrated GARCH (Generalized Autoregressive Heteroscedasticity) model estimated using a Generalized Error Distribution that allows for excess kurtosis. In candlestick charting, the low price forms the lower end of the candle or wick, showcasing the lowest market reach. Analyzing the low price is integral to understanding the full monthly price range and assessing market stability or distress.</notes>
+</var>
+<var ID="V045" name="c_wage_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Close estimate - Wage qualified labour</labl>
+  <sumStat type="Number of valid values">12930</sumStat>
+  <notes>c_wage_qualified_labour is the closing price estimate for the wage_qualified_labour at the end of each month. This figure indicates the final market price as recorded in the underlying surveys or estimated contemporaneously based on the other recorded price data, reflecting the closing market sentiment and valuation after a month's trading activity. In candlestick charts, the closing price helps form the main body of the candle, indicating the final standing of the market. It is vital for evaluating the closing market conditions, final demand, and forming comparative analysis with the opening price to understand market dynamics over the month.</notes>
+</var>
+<var ID="V046" name="inflation_wage_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Inflation - Wage qualified labour</labl>
+  <sumStat type="Number of valid values">12138</sumStat>
+  <notes>inflation_wage_qualified_labour provides the 12-month inflation rate, or price change rate, for wage_qualified_labour. This metric is calculated by comparing the current price against the price from 12 months prior, giving an annualized percentage change. Inflation rates are crucial economic indicators, reflecting the purchasing power and cost of living changes. For a more comprehensive understanding of overall inflation, analyzing a basket of food items rather than single commodities is recommended, as it offers a broader perspective of general price trends. This data is instrumental in economic planning, policy making, and understanding the macroeconomic environment.</notes>
+</var>
+<var ID="V047" name="trust_wage_qualified_labour" files="WLD_2023_RTFX_MKT">
+  <labl>Trust - Wage qualified labour</labl>
+  <sumStat type="Number of valid values">12930</sumStat>
+  <notes>trust_wage_qualified_labour offers a trust score, ranging from 1-10, reflecting the reliability of the inflation calculation for wage_qualified_labour. These scores are specific to each market, time period, and commodity, considering the data availability and accuracy for the preceding 12 months. Higher scores indicate greater confidence and robustness in the inflation figures, based on the quality and quantity of data used and the cross-validated accuracy of imputed data. This score is key for users to assess the credibility and dependability of the inflation data, aiding in more informed economic and financial analysis. A score of 10 corresponds to an entry for which up to 12 months of preceding data has been fully observed. Values below 6 highlight observations generated with extremely low confidence.</notes>
+</var>
+</dataDscr></codeBook>

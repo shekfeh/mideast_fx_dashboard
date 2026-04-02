@@ -1,0 +1,197 @@
+Product,Market,rows
+fuel_diesel,A'zaz,180
+fuel_diesel,Afrin,180
+fuel_diesel,Al Bab,180
+fuel_diesel,Al Balad,180
+fuel_diesel,Al Fiq,180
+fuel_diesel,Al Hamdaneya,180
+fuel_diesel,Al Kom,180
+fuel_diesel,Al Makhrim,180
+fuel_diesel,Al Malaab,180
+fuel_diesel,Al Mayadin,180
+fuel_diesel,Al Midan,180
+fuel_diesel,Al Tabqah,180
+fuel_diesel,Al Waer,180
+fuel_diesel,Al-Cha'ar,180
+fuel_diesel,Al-Hasakeh,180
+fuel_diesel,Aleppo,180
+fuel_diesel,Ar-Raqqa,180
+fuel_diesel,Ar-Rastan,180
+fuel_diesel,As-Safira,180
+fuel_diesel,As-Salamiyeh,180
+fuel_diesel,As-Sanamayn,180
+fuel_diesel,As-Suqaylabiyah,180
+fuel_diesel,As-Sweida,180
+fuel_diesel,At-Tall,180
+fuel_diesel,Atareb,180
+fuel_diesel,Banias,180
+fuel_diesel,Bennsh,180
+fuel_diesel,Bu Kamal,180
+fuel_diesel,Busra al Sham,180
+fuel_diesel,Damascus,180
+fuel_diesel,Dar'a,180
+fuel_diesel,Dar'a (XB),180
+fuel_diesel,Deir-ez-Zor,180
+fuel_diesel,Der Hafir,180
+fuel_diesel,Duma,180
+fuel_diesel,Eastern Ghouta,180
+fuel_diesel,Ein Issa,180
+fuel_diesel,Ein Terma,180
+fuel_diesel,Ekrema,180
+fuel_diesel,Hajar Aswad,180
+fuel_diesel,Hama,180
+fuel_diesel,Harem,180
+fuel_diesel,Hawash,180
+fuel_diesel,Hiffeh,180
+fuel_diesel,Homs,180
+fuel_diesel,Hrak,180
+fuel_diesel,Hula,180
+fuel_diesel,Idleb,180
+fuel_diesel,Inshaat,180
+fuel_diesel,Izr'a,180
+fuel_diesel,Jablah,180
+fuel_diesel,Jandar,180
+fuel_diesel,Jaramana,180
+fuel_diesel,Jdaideh,180
+fuel_diesel,Jisr al shughur,180
+fuel_diesel,Jizeh,180
+fuel_diesel,Khan Arnaba,180
+fuel_diesel,Kisweh,180
+fuel_diesel,Lattakia,180
+fuel_diesel,Maabada,180
+fuel_diesel,Maadan,180
+fuel_diesel,Market Average,180
+fuel_diesel,Maskanah,180
+fuel_diesel,Masyaf,180
+fuel_diesel,Menbij,180
+fuel_diesel,Moghambo,180
+fuel_diesel,Muhradah,180
+fuel_diesel,Mzeireb,180
+fuel_diesel,Nawa,180
+fuel_diesel,Nubul,180
+fuel_diesel,Qarraya,180
+fuel_diesel,Qaryatein,180
+fuel_diesel,Quamishli,180
+fuel_diesel,Qudsiya,180
+fuel_diesel,Qurdaha,180
+fuel_diesel,Quriyeh,180
+fuel_diesel,Rafid,180
+fuel_diesel,Rural Safita,180
+fuel_diesel,Sabkha,180
+fuel_diesel,Safita,180
+fuel_diesel,Salkhad,180
+fuel_diesel,Saqba,180
+fuel_diesel,Sarmada,180
+fuel_diesel,Sayda,180
+fuel_diesel,Sbeikhan,180
+fuel_diesel,Senjar,180
+fuel_diesel,Shahba,180
+fuel_diesel,Sheikh Badr,180
+fuel_diesel,Sheikh Sa'ad,180
+fuel_diesel,Shmetiyeh,180
+fuel_diesel,Shrebishat,180
+fuel_diesel,Sweiseh,180
+fuel_diesel,Talbiseh,180
+fuel_diesel,Tartous,180
+fuel_diesel,Tebni,180
+fuel_diesel,Tell Abiad,180
+fuel_diesel,Tell Tamer,180
+fuel_diesel,Zablatani,180
+fuel_gas,A'zaz,180
+fuel_gas,Afrin,180
+fuel_gas,Al Bab,180
+fuel_gas,Al Balad,180
+fuel_gas,Al Fiq,180
+fuel_gas,Al Hamdaneya,180
+fuel_gas,Al Kom,180
+fuel_gas,Al Makhrim,180
+fuel_gas,Al Malaab,180
+fuel_gas,Al Mayadin,180
+fuel_gas,Al Midan,180
+fuel_gas,Al Tabqah,180
+fuel_gas,Al Waer,180
+fuel_gas,Al-Cha'ar,180
+fuel_gas,Al-Hasakeh,180
+fuel_gas,Aleppo,180
+fuel_gas,Ar-Raqqa,180
+fuel_gas,Ar-Rastan,180
+fuel_gas,As-Safira,180
+fuel_gas,As-Salamiyeh,180
+fuel_gas,As-Sanamayn,180
+fuel_gas,As-Suqaylabiyah,180
+fuel_gas,As-Sweida,180
+fuel_gas,At-Tall,180
+fuel_gas,Atareb,180
+fuel_gas,Banias,180
+fuel_gas,Bennsh,180
+fuel_gas,Bu Kamal,180
+fuel_gas,Busra al Sham,180
+fuel_gas,Damascus,180
+fuel_gas,Dar'a,180
+fuel_gas,Dar'a (XB),180
+fuel_gas,Deir-ez-Zor,180
+fuel_gas,Der Hafir,180
+fuel_gas,Duma,180
+fuel_gas,Eastern Ghouta,180
+fuel_gas,Ein Issa,180
+fuel_gas,Ein Terma,180
+fuel_gas,Ekrema,180
+fuel_gas,Hajar Aswad,180
+fuel_gas,Hama,180
+fuel_gas,Harem,180
+fuel_gas,Hawash,180
+fuel_gas,Hiffeh,180
+fuel_gas,Homs,180
+fuel_gas,Hrak,180
+fuel_gas,Hula,180
+fuel_gas,Idleb,180
+fuel_gas,Inshaat,180
+fuel_gas,Izr'a,180
+fuel_gas,Jablah,180
+fuel_gas,Jandar,180
+fuel_gas,Jaramana,180
+fuel_gas,Jdaideh,180
+fuel_gas,Jisr al shughur,180
+fuel_gas,Jizeh,180
+fuel_gas,Khan Arnaba,180
+fuel_gas,Kisweh,180
+fuel_gas,Lattakia,180
+fuel_gas,Maabada,180
+fuel_gas,Maadan,180
+fuel_gas,Market Average,180
+fuel_gas,Maskanah,180
+fuel_gas,Masyaf,180
+fuel_gas,Menbij,180
+fuel_gas,Moghambo,180
+fuel_gas,Muhradah,180
+fuel_gas,Mzeireb,180
+fuel_gas,Nawa,180
+fuel_gas,Nubul,180
+fuel_gas,Qarraya,180
+fuel_gas,Qaryatein,180
+fuel_gas,Quamishli,180
+fuel_gas,Qudsiya,180
+fuel_gas,Qurdaha,180
+fuel_gas,Quriyeh,180
+fuel_gas,Rafid,180
+fuel_gas,Rural Safita,180
+fuel_gas,Sabkha,180
+fuel_gas,Safita,180
+fuel_gas,Salkhad,180
+fuel_gas,Saqba,180
+fuel_gas,Sarmada,180
+fuel_gas,Sayda,180
+fuel_gas,Sbeikhan,180
+fuel_gas,Senjar,180
+fuel_gas,Shahba,180
+fuel_gas,Sheikh Badr,180
+fuel_gas,Sheikh Sa'ad,180
+fuel_gas,Shmetiyeh,180
+fuel_gas,Shrebishat,180
+fuel_gas,Sweiseh,180
+fuel_gas,Talbiseh,180
+fuel_gas,Tartous,180
+fuel_gas,Tebni,180
+fuel_gas,Tell Abiad,180
+fuel_gas,Tell Tamer,180
+fuel_gas,Zablatani,180

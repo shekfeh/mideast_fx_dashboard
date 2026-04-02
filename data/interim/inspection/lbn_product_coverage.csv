@@ -1,0 +1,4 @@
+Product,rows,n_months,n_markets,first_date,last_date,median_close
+fuel_diesel,171,171,1,2012-01-01,2026-03-01,17400.0
+fuel_gas,171,171,1,2012-01-01,2026-03-01,16475.76
+fuel_petrol_gasoline_95_octane,171,171,1,2012-01-01,2026-03-01,24629.48

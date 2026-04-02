@@ -1,0 +1,4 @@
+item_name,n_months,min_date,max_date,median_value,selected_for_basket,dataset_type
+fuel_diesel,171,2012-01-01,2026-03-01,17400.0,1,energy
+fuel_gas,171,2012-01-01,2026-03-01,16475.76,1,energy
+fuel_petrol_gasoline_95_octane,171,2012-01-01,2026-03-01,24629.48,1,energy

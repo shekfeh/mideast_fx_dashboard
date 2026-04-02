@@ -1,0 +1,86 @@
+date,country,title,series_name,series_class,value,unit,frequency,source,source_file,mom_change_pct,quality_flag,quality_reason,suspicious_context,suspicious_source_file,notes
+2023-09-01,SYR,wfp_syria_price_bulletin_sep_2023,MEB_WFP_OBSERVED,observed_meb,13929.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/wfp_syria_price_bulletin_sep_2023.pdf,12.0,suspicious_low_value,MEB unusually low: 13929.0,"Minimum Expenditure Basket in- livelihoods due to earthquake, while the current
+creased for the fourteenth consecutive regional conflict may further upend food prices
+month to reach SYP 2,198,000 in Septem-
+in near-term. All commodities, except subsidized
+ber 2023. The cost of living nearly doubled
+bread and vegetable oil, more than doubled
+in the first nine months of 2023, and in- Chart 1: National min., max. and mean food basket
+since the start of this year.
+creased fourfold in two years. The likely
+increased energy demand as winter ap-
+Deir-ez-Zor and As-Sweida governorates had the
+proaches, and the current regional conflict
+highest monthly percentage increase for the
+are a stark reminder of the near-term
+threat to any price moderation.
+food basket, at 23 percent, followed by Damas-
+cus city at 22 percent (figure 1). Rice and lentils
+being key sources of monthly pressure in Deir-ez
+○ The local currency was devalued, the -Zor and As-Sweida. Over the last 12 months, the
+fourth time in 2023, on 1st October 2023 food basket more than tripled in Damascus,
+to reach SYP 11,557 to a dollar from SYP
+Dar’a, Lattakia, Rural Damascus, and As-Sweida.
+8,542. In the process, Syrian pound traded
+Idleb had relatively lowest yearly increase Map 1: Location of markets monitored by WFP ,
+at SYP 13,929",data/raw/wfp_bulletins/wfp_syria_price_bulletin_sep_2023.pdf,Observed MEB extracted from WFP bulletin PDF
+2023-10-01,SYR,wfp_syria_price_bulletin_october_2023,MEB_WFP_OBSERVED,observed_meb,1030017.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/wfp_syria_price_bulletin_october_2023.pdf,300.0,,,"cost of living, as measured by the
+Minimum Expenditure Basket, contin- gust 2023, it could only cover 20 percent of the
+ued its upward trend in October 2023, total cost of the basket.
+reaching SYP 2,277,793 for a family of
+Despite recent easiness in price of rice, wheat,
+five. This October MEB meant that the
+Chart 1: National min., max. and mean food basket
+cost of living nearly doubled in the first and vegetable oil on the global market, a favora-
+cost, SYP
+ten months of 2023 and quadrupled ble condition for food import dependent country,
+over a two-year period, while real wag- a relatively weaker Syrian pound, among other
+es remained stagnant as the minimum
+factors, limited such gains on the domestic mar-
+wage constituted only eight percent of
+ket. Additionally, the rise in fuel prices, driven by a
+the MEB in October.
+reduction in fuel subsidies, contributed to infla-
+○ Following the devaluation in early tionary pressures, posing potential fundamental
+October 2023, the Syrian pound experi-
+food security risks.
+enced a five percent loss on the parallel
+market by the third week of November. At governorate level, the month-on-month (m-o-
+At the rate of SYP 14,020 to a dollar, the m) price changes for the food basket moderated
+Map 1: Location of markets monitored by WFP ,
+local currency depreciated by 56 per-
+for all areas except in Hama (up seven percent). In
+including earthquake affected areas.
+cent since the beginning of this year,
+terms of nominal values, Dara recorded the high-
+lost 75 percent of its value over two
+est price for the reference food basket at SYP
+years, and 83 percent loss in three
+years. 1,104,515, followed by Damascus at SYP
+1,030,017,",,Observed MEB extracted from WFP bulletin PDF
+2023-11-01,SYR,WFP_20Syria_20Price_20Bulletin_20November_202023,MEB_WFP_OBSERVED,observed_meb,185940.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20November_202023.pdf,-6.9,,,"MEB) remained elevat- year and quadrupled in cost over the course
+ed, reaching SYP 2,307,201 (USD 184) for a of two years. Despite the monthly minimum
+family of five. This November's MEB indi- wage doubling to SYP 185,940",,Observed MEB extracted from WFP bulletin PDF
+2024-05-01,SYR,WFP_20Syria_20Price_20Bulletin_20May_202024,MEB_WFP_OBSERVED,observed_meb,2621346.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20May_202024.pdf,94.0,,,"cost of living as measured by the Minimum Expenditure Basket
+(MEB) remained stable compared to the previous month, averaging
+SYP 2,621,346",,Observed MEB extracted from WFP bulletin PDF
+2024-06-01,SYR,WFP_20Syria_20Price_20Bulletin_20June_202024,MEB_WFP_OBSERVED,observed_meb,2579089.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20June_202024.pdf,92.0,,,"cost of living, as measured by the Minimum Expenditure Basket
+(MEB), decreased by two percent from the previous month, averaging
+SYP 2,579,089",,Observed MEB extracted from WFP bulletin PDF
+2024-07-01,SYR,WFP_20Syria_20Price_20Bulletin_20July_202024,MEB_WFP_OBSERVED,observed_meb,2583059.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20July_202024.pdf,97.0,,,"cost of living in Syria, as measured by the Minimum Expenditure
+Basket (MEB), remained stable from the previous month, averaging SYP
+2,583,059",,Observed MEB extracted from WFP bulletin PDF
+2024-09-01,SYR,WFP_20Syria_20Price_20Bulletin_20September_202024,MEB_WFP_OBSERVED,observed_meb,2664784.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20September_202024.pdf,11.0,,,"cost of living, measured by the Minimum Expenditure Basket (MEB), held steady
+from the previous month, averaging SYP 2,664,784",,Observed MEB extracted from WFP bulletin PDF
+2024-10-01,SYR,WFP_20Syria_20Price_20Bulletin_20October_202024,MEB_WFP_OBSERVED,observed_meb,2719358.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20October_202024.pdf,19.0,,,"cost of living, measured by the Minimum Expenditure Basket (MEB), rose by two percent from
+the previous month to SYP 2,719,358,",,Observed MEB extracted from WFP bulletin PDF
+2025-01-01,SYR,WFP_20Syria_20Price_20Bulletin_20-_20January_202025,MEB_WFP_OBSERVED,observed_meb,2500000.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20-_20January_202025.pdf,-15.0,,,"cost of living, as measured by the Minimum Expenditure Basket (MEB), fell by 15 percent to SYP
+2.5 million",,Observed MEB extracted from WFP bulletin PDF
+2025-07-01,SYR,WFP_20Monthly_20Market_20Price_20Bulletin_20-_20Food_20Security_20Analysis_20Syria_20-_20July_202025_20-_20ISSUE_20127,MEB_WFP_OBSERVED,observed_meb,1900000.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Monthly_20Market_20Price_20Bulletin_20-_20Food_20Security_20Analysis_20Syria_20-_20July_202025_20-_20ISSUE_20127.pdf,-1.8,,,"cost of living in July 2025, as measured by the Minimum Expenditure Basket (MEB),
+decreased by three percent to SYP 1.9 million",,Observed MEB extracted from WFP bulletin PDF
+2025-09-01,SYR,WFP-0000170276,MEB_WFP_OBSERVED,observed_meb,2200000.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP-0000170276.pdf,16.0,,,"cost of living in September 2025, as measured by the Minimum Expenditure Basket
+(MEB), increased by seven percent to SYP 2.2 million",,Observed MEB extracted from WFP bulletin PDF
+2025-10-01,SYR,WFP_20Syria_20Price_20Bulletin_202025_October_0,MEB_WFP_OBSERVED,observed_meb,2300000.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_202025_October_0.pdf,-11.0,,,"cost of living in October 2025, as measured by the Minimum Expenditure Basket
+(MEB), increased by seven percent to SYP 2.3 million",,Observed MEB extracted from WFP bulletin PDF
+2025-11-01,SYR,WFP_20Syria_20Price_20Bulletin_20_20November_202025_20_20Issue_20131,MEB_WFP_OBSERVED,observed_meb,2270000.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20_20November_202025_20_20Issue_20131.pdf,-0.7,,,"cost of living in November 2025, as measured by the Minimum Expenditure Basket
+(MEB), decreased by 0.7 percent to SYP 2.27 million",,Observed MEB extracted from WFP bulletin PDF

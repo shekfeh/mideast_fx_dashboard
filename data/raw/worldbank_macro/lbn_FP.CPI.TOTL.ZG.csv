@@ -1,0 +1,17 @@
+date,value,country,indicator_code,indicator_name,source,series_name
+2009-01-01,1.19509671165543,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2010-01-01,3.98347941855833,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2011-01-01,4.97148571692384,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2012-01-01,6.58147447683677,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2013-01-01,4.82101956297399,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2014-01-01,1.8546042134091,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2015-01-01,-3.74914524799629,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2016-01-01,-0.783359624361508,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2017-01-01,4.32135218303191,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2018-01-01,6.07698907889607,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2019-01-01,3.00538949390383,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2020-01-01,84.8643330472041,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2021-01-01,154.756096023393,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2022-01-01,171.205491336641,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2023-01-01,221.341644023365,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT
+2024-01-01,45.2430422716718,LBN,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",World Bank API,CPI_INFLATION_ANNUAL_PCT

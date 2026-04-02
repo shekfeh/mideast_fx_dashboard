@@ -1,0 +1,5 @@
+country,series_name,series_class,frequency,source,rows,min_date,max_date,min_value,max_value
+LBN,FOOD_PRICE_WB_PROXY_BUILTIN_INDEX,food_price_proxy,monthly,World Bank Market Dataset,171,2012-01-01,2026-03-01,0.77,96.6
+LBN,FOOD_PRICE_WB_PROXY_INDEX_MEAN,food_price_proxy,monthly,World Bank Market Dataset,171,2012-01-01,2026-03-01,86.15379665716524,8153.446694297693
+LBN,FOOD_PRICE_WB_PROXY_INDEX_MEDIAN,food_price_proxy,monthly,World Bank Market Dataset,171,2012-01-01,2026-03-01,96.17812593249087,7211.042335922499
+LBN,FOOD_PRICE_WB_PROXY_RAW_MEDIAN,food_price_proxy,monthly,World Bank Market Dataset,171,2012-01-01,2026-03-01,1908.345,235568.16499999998

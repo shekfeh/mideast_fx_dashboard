@@ -1,0 +1,4 @@
+country,series_name,series_class,frequency,source,rows,min_date,max_date,min_value,max_value
+LBN,ENERGY_PRICE_WB_PROXY_INDEX_MEAN,energy_price_proxy,monthly,World Bank Market Dataset,171,2012-01-01,2026-03-01,100.0,14874.54646274478
+LBN,ENERGY_PRICE_WB_PROXY_INDEX_MEDIAN,energy_price_proxy,monthly,World Bank Market Dataset,171,2012-01-01,2026-03-01,94.72252919338165,11986.175246612082
+LBN,ENERGY_PRICE_WB_PROXY_RAW_MEDIAN,energy_price_proxy,monthly,World Bank Market Dataset,171,2012-01-01,2026-03-01,11000.0,2185814.5

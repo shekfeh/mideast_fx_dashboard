@@ -1,0 +1,77 @@
+date,country,title,series_name,series_class,value,unit,frequency,source,source_file,mom_change_pct,quality_flag,quality_reason,suspicious_context,suspicious_source_file,notes
+2023-09-01,SYR,wfp_syria_price_bulletin_sep_2023,FOOD_BASKET_WFP_OBSERVED,observed_food_basket,13929.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/wfp_syria_price_bulletin_sep_2023.pdf,,suspicious_low_value,Food basket unusually low: 13929.0,"Food Basket1
+At the end of the third quarter of 2023, the Figure 1: Food basket cost and changes, SYP
+○ The September 2023 standard reference
+national average price of a WFP standard refer-
+food basket increased by 100 percent
+ence food basket for a family of five reached SYP
+since the start of 2023, tripled compared
+938,000, doubled since the start of this year, and
+to a year earlier, reaching SYP 938,000
+(USD 81 at the official exchange rate of tripled in 12 months. Currency loss contributed
+SYP 11,557). Beyond the slide in the Syrian significantly to the annual price surge. Beyond
+pound, cuts in fuel subsidies in recent the slide in the Syrian pound, cuts in fuel subsi-
+months provided further inflationary pres-
+dies in recent months provided further inflation-
+sures on the cost of the basket.
+ary pressures. And that’s not accounting for
+community-level shocks that disrupted lives and
+○ The Minimum Expenditure Basket in- livelihoods due to earthquake, while the current
+creased for the fourteenth consecutive regional conflict may further upend food prices
+month to reach SYP 2,198,000 in Septem-
+in near-term. All commodities, except subsidized
+ber 2023. The cost of living nearly doubled
+bread and vegetable oil, more than doubled
+in the first nine months of 2023, and in- Chart 1: National min., max. and mean food basket
+since the start of this year.
+creased fourfold in two years. The likely
+increased energy demand as winter ap-
+Deir-ez-Zor and As-Sweida governorates had the
+proaches, and the current regional conflict
+highest monthly percentage increase for the
+are a stark reminder of the near-term
+threat to any price moderation.
+food basket, at 23 percent, followed by Damas-
+cus city at 22 percent (figure 1). Rice and lentils
+being key sources of monthly pressure in Deir-ez
+○ The local currency was devalued, the -Zor and As-Sweida. Over the last 12 months, the
+fourth time in 2023, on 1st October 2023 food basket more than tripled in Damascus,
+to reach SYP 11,557 to a dollar from SYP
+Dar’a, Lattakia, Rural Damascus, and As-Sweida.
+8,542. In the process, Syrian pound traded
+Idleb had relatively lowest yearly increase Map 1: Location of markets monitored by WFP ,
+at SYP 13,929",data/raw/wfp_bulletins/wfp_syria_price_bulletin_sep_2023.pdf,Observed food basket extracted from WFP bulletin PDF
+2023-10-01,SYR,wfp_syria_price_bulletin_october_2023,FOOD_BASKET_WFP_OBSERVED,observed_food_basket,187940.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/wfp_syria_price_bulletin_october_2023.pdf,,,,"Food Basket1
+In October 2023, the WFP reference food
+Figure 1: Food basket cost and changes, SYP
+○ The reference food basket for Octo-
+basket for a family of five amounted to SYP
+ber 2023 doubled since the start of
+928,587, marking a 100 percent increase com-
+2023, surged by 162 percent compared
+pared to the beginning of the year. The reference
+to a year earlier, and quadrupled within
+a two-year timeframe. The relatively basket, encompassing essential staples of bread,
+weaker Syrian pound and recent reduc- rice, lentils, sugar, vegetable oil, and sugar, expe-
+tions in fuel subsidies have exerted in- rienced a 162 percent surge compared to the pre-
+flationary pressures on the cost, posing
+vious year and quadrupled in cost over the course
+fundamental risks to food security.
+of two years. Despite the monthly minimum wage
+doubling to SYP 187,940",,Observed food basket extracted from WFP bulletin PDF
+2023-11-01,SYR,WFP_20Syria_20Price_20Bulletin_20November_202023,FOOD_BASKET_WFP_OBSERVED,observed_food_basket,920157.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20November_202023.pdf,,,,"Food Basket1
+○ The reference food basket for Novem- In November 2023, the cost of the
+Figure 1: Food basket cost and changes, SYP
+ber 2023 continued to remain at histori- standard reference food basket remained
+cally high levels. Priced at SYP 920,157,",,Observed food basket extracted from WFP bulletin PDF
+2024-05-01,SYR,WFP_20Syria_20Price_20Bulletin_20May_202024,FOOD_BASKET_WFP_OBSERVED,observed_food_basket,12267.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20May_202024.pdf,,suspicious_low_value,Food basket unusually low: 12267.0,"food basket costs: 2020-2024
+Energy prices Source: WFP
+• The diesel national price for transport in May 2024 increased by 3 percent compared to the preceding month,
+averaging at SYP 12,267",data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20May_202024.pdf,Observed food basket extracted from WFP bulletin PDF
+2024-06-01,SYR,WFP_20Syria_20Price_20Bulletin_20June_202024,FOOD_BASKET_WFP_OBSERVED,observed_food_basket,12560.0,SYP,monthly,WFP Bulletin,data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20June_202024.pdf,,suspicious_low_value,Food basket unusually low: 12560.0,"food basket costs: 2020-2024
+Source: WFP
+WFP VAM | Food Security Analysis
+Monthly Market Price Bulletin | Syrian Arab Republic | June 2024 Page 6
+Energy prices
+• The diesel national parallel market price for transport in in June 2024 increased by 2 percent compared to the
+p receding month, averaging at SYP 12,560",data/raw/wfp_bulletins/WFP_20Syria_20Price_20Bulletin_20June_202024.pdf,Observed food basket extracted from WFP bulletin PDF

@@ -1,0 +1,14 @@
+column_name,description,unit,frequency
+date,Monthly observation date,date,monthly
+country,ISO3 country code,iso3,monthly
+cpi_food_fao,FAO food CPI monthly series,index,monthly
+cpi_general_wb,World Bank CPI annual series expanded to monthly,index,monthly
+food_price_proxy,Food price monthly proxy series,index_or_price,monthly
+energy_price_proxy,Energy price monthly proxy series,index_or_price,monthly
+fx_parallel,Preferred parallel/unofficial FX series,LCU_per_USD,monthly
+fx_official,Preferred official FX series expanded to monthly if annual,LCU_per_USD,monthly
+fx_official_daily,Daily official FX if available,LCU_per_USD,daily
+fx_spread,Parallel FX minus official FX,LCU_per_USD,monthly
+fx_ratio,Parallel FX divided by official FX,ratio,monthly
+food_inflation_proxy,MoM percent change of food_price_proxy,fraction,monthly
+energy_inflation_proxy,MoM percent change of energy_price_proxy,fraction,monthly

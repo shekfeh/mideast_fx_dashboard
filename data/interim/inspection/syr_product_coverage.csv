@@ -1,0 +1,3 @@
+Product,rows,n_months,n_markets,first_date,last_date,median_close
+fuel_diesel,17640,180,98,2011-01-01,2025-12-01,236.675
+fuel_gas,17640,180,98,2011-01-01,2025-12-01,3109.215

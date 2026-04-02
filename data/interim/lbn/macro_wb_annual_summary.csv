@@ -1,0 +1,4 @@
+country,series_name,series_class,frequency,source,rows,min_date,max_date,min_value,max_value
+LBN,CPI_INDEX,general_cpi,annual,World Bank API,17,2008-01-01,2024-01-01,95.0333819639543,7751.11367489034
+LBN,CPI_INFLATION_ANNUAL_PCT,inflation_rate,annual,World Bank API,16,2009-01-01,2024-01-01,-3.74914524799629,221.341644023365
+LBN,FX_OFFICIAL_LCU_PER_USD,fx_official,annual,World Bank API,65,1960-01-01,2024-01-01,2.30198333241667,89500.0
