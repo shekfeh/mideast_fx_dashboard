@@ -7,6 +7,11 @@
 
 This project builds a **data pipeline and interactive dashboard** for analyzing macroeconomic dynamics in fragile and crisis-affected economies.
 
+live preview is available under:
+
+https://mideastfx.streamlit.app/
+
+
 It integrates:
 
 - Foreign exchange (official vs parallel)
